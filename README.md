@@ -1,8 +1,12 @@
 # RobotArena
 
+**[下载 Windows 试玩版（v1.0.0）](https://github.com/Patrick-Star-Von/RobotArena/releases/download/v1.0.0/RobotArena-Windows-x64.zip)**
+
+下载 ZIP 后完整解压，双击 `RobotArena.exe` 即可开始游戏，无需安装 Unity。
+
 基于 Unity URP 的 Windows 第三人称 Roguelite 动作游戏客户端实习作品。玩家在科幻竞技场中与多种敌人交战，每波开始前从随机强化中选择两项，清空全部波次后获胜。
 
-![竞技场俯视图](Captures/RobotArena.png)
+![RobotArena 实际战斗画面](Captures/RobotArena-Gameplay.png)
 
 ## 主要功能
 
