@@ -1,0 +1,41 @@
+# Keep only the Unity project, documentation and reproducible measurements at the root.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/Captures/
+
+# Generated Unity and IDE artifacts.
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Builds/
+/.vscode/
+/.vs/
+*.csproj
+*.sln
+*.user
+*.suo
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Keep the lossless .raw.gz archives and the reports/CSV, not duplicate local outputs.
+/Captures/**/Build/
+/Captures/**/Builds/
+/Captures/**/IsolatedProject/
+/Captures/**/*.raw
+/Captures/**/*.log
+
+# Local credentials and signing material.
+.env
+.env.*
+*.pfx
+*.p12
+*.keystore
+*.jks

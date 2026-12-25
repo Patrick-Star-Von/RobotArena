@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3bebc0ae5937d24e9109c640666eed4, type: 3}
+  m_Name: SniperShot
+  m_EditorClassIdentifier: 
+  animState: Sniper-Aiming-Fire
+  clip: {fileID: 7400000, guid: 1c16da75aa13a2543949e3e086760134, type: 2}
+  attackSound: {fileID: 8300000, guid: 039dfbda1b6204409aeb52ea32a3aef0, type: 3}
+  duration: 0.33333334
+  hitStart: 0
+  hitEnd: 0
+  cancelStart: 0
+  damage: 30
+  hitStunDuration: 0.2
+  knockbackForce: 1.5
+  nextCombo: {fileID: 0}
+  hitBoxIndex: 0
+  attackRange: 20
+  cooldown: 1.8

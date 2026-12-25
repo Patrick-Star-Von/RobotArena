@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b72669e634ff70c47a90bd18bd3325c0, type: 3}
+  m_Name: L2_hand
+  m_EditorClassIdentifier: 
+  animState: Unarmed-Attack-L2
+  clip: {fileID: 7400000, guid: f98dcc35ad179a9458e951b51bcbd5cc, type: 3}
+  attackSound: {fileID: 8300000, guid: f64645274284d784286a968d4afbd09a, type: 3}
+  duration: 0.8000001
+  hitStart: 0.3039961
+  hitEnd: 0.38384798
+  cancelStart: 0.59097385
+  damage: 10
+  hitStunDuration: 0.4
+  knockbackDistance: 4
+  nextCombo: {fileID: 11400000, guid: b1e24bfe2c187a247bb55d716abd031d, type: 2}
+  hitBoxIndex: 0
+  attackTurnMaxDeg: 30

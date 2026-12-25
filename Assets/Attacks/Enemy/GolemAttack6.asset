@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3bebc0ae5937d24e9109c640666eed4, type: 3}
+  m_Name: GolemAttack6
+  m_EditorClassIdentifier: 
+  animState: 2Hand-Axe-Attack6
+  clip: {fileID: 7400000, guid: 3b28b8ccdf4d0104082b76bc771f02ac, type: 3}
+  attackSound: {fileID: 8300000, guid: 1f3ddd93a29900d4ab0f9b69bf02d29e, type: 3}
+  duration: 1.6666667
+  hitStart: 0.475
+  hitEnd: 0.925
+  cancelStart: 0
+  damage: 40
+  hitStunDuration: 0.8
+  knockbackForce: 2
+  nextCombo: {fileID: 0}
+  hitBoxIndex: 0
+  attackRange: 2.8
+  cooldown: 1

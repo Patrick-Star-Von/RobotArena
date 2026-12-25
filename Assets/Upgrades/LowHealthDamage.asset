@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ba06761dee160d4583dd862534a9bb9, type: 3}
+  m_Name: LowHealthDamage
+  m_EditorClassIdentifier: 
+  title: "\u7EDD\u5883\u53CD\u51FB"
+  description: "\u751F\u547D\u4F4E\u4E8E\u4E00\u534A\u65F6\u589E\u52A0\u4F24\u5BB3"
+  effect: 5
+  amount: 0.9
+  accent: {r: 1, g: 0.6039216, b: 0.5137255, a: 1}

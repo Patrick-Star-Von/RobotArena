@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b72669e634ff70c47a90bd18bd3325c0, type: 3}
+  m_Name: L1_hand
+  m_EditorClassIdentifier: 
+  animState: Unarmed-Attack-L1
+  clip: {fileID: 7400000, guid: bcdcf72ce9be81046bd0d136f55a9efb, type: 3}
+  attackSound: {fileID: 8300000, guid: 18fda017e94319a4ba06c1f3843e9068, type: 3}
+  duration: 0.8000001
+  hitStart: 0.28
+  hitEnd: 0.3591449
+  cancelStart: 0.5149644
+  damage: 10
+  hitStunDuration: 0.2
+  knockbackDistance: 1
+  nextCombo: {fileID: 11400000, guid: faeba144533e7534491ccdf20d80fe6c, type: 2}
+  hitBoxIndex: 0
+  attackTurnMaxDeg: 30

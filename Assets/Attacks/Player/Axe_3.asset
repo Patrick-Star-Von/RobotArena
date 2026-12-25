@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b72669e634ff70c47a90bd18bd3325c0, type: 3}
+  m_Name: Axe_3
+  m_EditorClassIdentifier: 
+  animState: 2Hand-Axe-Attack3
+  clip: {fileID: 7400000, guid: 90161ceb80aeaf64792d46c2276c0a61, type: 3}
+  attackSound: {fileID: 8300000, guid: 68ac7c55765933d40835defbccf9f137, type: 3}
+  duration: 1.6666667
+  hitStart: 0.44408092
+  hitEnd: 0.74821854
+  cancelStart: 1.1599367
+  damage: 20
+  hitStunDuration: 1
+  knockbackDistance: 0.25
+  nextCombo: {fileID: 11400000, guid: f48abd54134b08341bbdee2709e96a8a, type: 2}
+  hitBoxIndex: 0
+  attackTurnMaxDeg: 30
