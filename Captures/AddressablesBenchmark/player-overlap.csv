@@ -1,0 +1,72 @@
+﻿variant,path,packedBytes
+A,Resources/unity_builtin_extra,15880
+A,Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/FallbackShader.shader,3240
+A,Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackError.shader,3524
+A,Assets/Material/M_BladeTrail.mat,76
+A,Assets/Material/M_Rival.mat,1216
+A,Assets/PolygonFantasyRivals/Textures/FantasyRivals_Texture_01_A.png,2796388
+A,Assets/PolygonSciFiCity/Textures/PolygonScifi_01_A.png,2796380
+A,Assets/PolygonSciFiCity/Models/Characters.fbx,537272
+A,Assets/Shaders/SG_RobotDissolve.shadergraph,27128
+A,Packages/com.unity.render-pipelines.universal/Shaders/Unlit.shader,12644
+A,Assets/Shaders/BladeTrail.shader,3856
+A,Packages/com.unity.shadergraph/Editor/Resources/Shaders/FallbackError.shader,3400
+A,Assets/Anims/anim/Move/RPG-Character@Relax-Idle.FBX,163044
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-L1.FBX,51872
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-B1.FBX,53336
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-R1.FBX,51200
+A,Assets/Anims/anim/Attacks/2Hand-Axe-Attack4.FBX,146516
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-F1.FBX,50448
+A,Assets/Anims/anim/Move/RPG-Character@Unarmed-Sprint.FBX,61168
+A,Assets/Anims/anim/Attacks/Unarmed-Attack-L1.FBX,72940
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-R1.FBX,51496
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-F1.FBX,51160
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-L1.FBX,50448
+A,Assets/Anims/anim/Attacks/Unarmed-Death.FBX,117884
+A,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-B1.FBX,52208
+A,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack4.wav,10252
+A,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack1.wav,21004
+A,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel1.wav,8036
+A,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbarianHit.wav,5380
+A,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack3.wav,20876
+A,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack2.wav,35372
+A,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel3.wav,4132
+A,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel2.wav,4484
+A,Assets/Feel/NiceVibrations/HapticSamples/Impacts/CombatPunch2.wav,4064
+A,Assets/Feel/MMTools/Core/MMAudio/MMSoundManager/Settings/MMSoundManagerAudioMixer.mixer,648
+B,Resources/unity_builtin_extra,15880
+B,Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/FallbackShader.shader,3240
+B,Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackError.shader,3524
+B,Assets/Material/M_BladeTrail.mat,76
+B,Assets/Material/M_Rival.mat,1216
+B,Assets/PolygonFantasyRivals/Textures/FantasyRivals_Texture_01_A.png,2796388
+B,Assets/PolygonSciFiCity/Textures/PolygonScifi_01_A.png,2796380
+B,Assets/PolygonSciFiCity/Models/Characters.fbx,537272
+B,Assets/Shaders/SG_RobotDissolve.shadergraph,27128
+B,Packages/com.unity.render-pipelines.universal/Shaders/Unlit.shader,12644
+B,Assets/Shaders/BladeTrail.shader,3856
+B,Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader,28516
+B,Packages/com.unity.shadergraph/Editor/Resources/Shaders/FallbackError.shader,3400
+B,Assets/Anims/anim/Move/RPG-Character@Relax-Idle.FBX,163044
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-L1.FBX,51872
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-B1.FBX,53336
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-R1.FBX,51200
+B,Assets/Anims/anim/Attacks/2Hand-Axe-Attack4.FBX,146516
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-F1.FBX,50448
+B,Assets/Anims/anim/Move/RPG-Character@Unarmed-Sprint.FBX,61168
+B,Assets/Anims/anim/Attacks/Unarmed-Attack-L1.FBX,72940
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-R1.FBX,51496
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/2Hand-Axe/RPG-Character@2Hand-Axe-GetHit-F1.FBX,51160
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-L1.FBX,50448
+B,Assets/Anims/anim/Attacks/Unarmed-Death.FBX,117884
+B,Assets/ExplosiveLLC/RPG Character Mecanim Animation Pack/Animations/Unarmed/RPG-Character@Unarmed-GetHit-B1.FBX,52208
+B,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack4.wav,10252
+B,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack1.wav,21004
+B,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel1.wav,8036
+B,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbarianHit.wav,5380
+B,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack3.wav,20876
+B,Assets/Feel/FeelDemos/Barbarians/Sounds/FeelBarbariansAttack2.wav,35372
+B,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel3.wav,4132
+B,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel2.wav,4484
+B,Assets/Feel/NiceVibrations/HapticSamples/Impacts/CombatPunch2.wav,4064
+B,Assets/Feel/MMTools/Core/MMAudio/MMSoundManager/Settings/MMSoundManagerAudioMixer.mixer,648

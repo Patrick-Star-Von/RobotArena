@@ -47,6 +47,32 @@ public class PoolManager : SingletonMono<PoolManager>
             pool.Push(CreateInstance(prefab));
     }
 
+    // 提前预热时，本波已借出的敌人也计入容量。临近开波时只看空闲实例。
+    internal int CountInstances(GameObject prefab, bool includeRented)
+    {
+        int count = pools.TryGetValue(prefab, out var pool) ? pool.Count : 0;
+        if (!includeRented) return count;
+
+        foreach (var entry in rentedFrom)
+            if (entry.Value == prefab && entry.Key != null) count++;
+        return count;
+    }
+
+    internal AsyncInstantiateOperation<GameObject> CreateInactiveAsync(GameObject prefab, int count)
+    {
+        return UnityEngine.Object.InstantiateAsync(prefab, count, storage);
+    }
+
+    internal void StorePrewarmed(GameObject prefab, GameObject[] instances)
+    {
+        var pool = GetPool(prefab);
+        foreach (var instance in instances)
+        {
+            instance.SetActive(false);
+            pool.Push(instance);
+        }
+    }
+
     public GameObject Get(GameObject prefab)
     {
         return Get(prefab, Vector3.zero, Quaternion.identity);

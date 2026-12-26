@@ -3,15 +3,19 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.Profiling;
 using UnityEngine;
+using UnityEngine.AddressableAssets;
 using UnityEngine.AI;
+using UnityEngine.ResourceManagement.AsyncOperations;
 
 public class BattleManager : MonoBehaviour
 {
     [Serializable]
     public class EnemyGroup
     {
-        public Enemy prefab;
+        public AssetReferenceGameObject prefabRef;
         [Min(1)] public int count = 1;
+
+        [NonSerialized] public Enemy prefab;
     }
 
     [Serializable]
@@ -42,7 +46,14 @@ public class BattleManager : MonoBehaviour
     readonly List<Health> alive = new();
     readonly HashSet<Enemy> pendingRecycle = new();
     readonly List<Vector3> positions = new();
+    // 每种敌人只加载一次。对象池仍持有实例时，不能按波次释放预制体。
+    readonly Dictionary<string, AsyncOperationHandle<GameObject>> enemyHandles = new();
     static readonly ProfilerMarker SpawnMarker = new(ProfilerCategory.Scripts, "BattleManager.SpawnEnemy");
+    // 只在当前波刷完之后准备下一波，因此同时最多有一份预热需求。
+    readonly Dictionary<GameObject, int> waveNeeds = new();
+    AsyncInstantiateOperation<GameObject> warmup;
+    int preparedWave = -1;
+    bool preparationFailed;
     Health player;
     int nextPoint;
 
@@ -50,18 +61,26 @@ public class BattleManager : MonoBehaviour
     {
         var character = PlayerManager.Instance.Player;
         player = character.GetComponent<Health>();
-        if (!ValidateSetup()) yield break;
         if (PoolManager.Instance == null)
         {
             Debug.LogError("战斗场景需要 PoolManager。", this);
             yield break;
         }
-        PrewarmEnemies();
+        if (!ValidateSetup()) yield break;
         player.OnDeath += LoseBattle;
+        yield return PrepareWave(0);
 
         for (int i = 0; i < waves.Count; i++)
         {
-            if (i > 0) yield return new WaitForSeconds(waveInterval);
+            if (i > 0)
+            {
+                yield return new WaitForSeconds(waveInterval);
+                while (preparedWave < i && !preparationFailed) yield return null;
+                // 上一波的尸体可能仍在溶解。选卡前补齐还借不到的实例。
+                if (!preparationFailed) yield return FillPool(includeRented: false);
+            }
+            if (preparationFailed) yield break;
+
             if (waveUpgrades != null)
                 yield return waveUpgrades.ChooseAndApply(character, i + 1);
 
@@ -100,6 +119,8 @@ public class BattleManager : MonoBehaviour
                 }
             }
 
+            if (i + 1 < waves.Count) StartCoroutine(PrepareWave(i + 1));
+
             // 这一波全部刷出后才开始判断清场，避免生成中途杀光敌人而跳波。
             while (AliveCount > 0) yield return null;
         }
@@ -113,6 +134,84 @@ public class BattleManager : MonoBehaviour
         character.enabled = false;
         OnVictory?.Invoke();
         Debug.Log("全部波次已清空，战斗胜利。", this);
+    }
+
+    IEnumerator PrepareWave(int index)
+    {
+        // 避开上一波最后一批敌人的激活帧。
+        if (index > 0) yield return null;
+        var groups = waves[index].enemyGroups;
+
+        // 先提交本波缺少的加载请求，再逐个等待结果。同类敌人整局只加载一次。
+        foreach (var group in groups)
+        {
+            var reference = group.prefabRef;
+            if (!enemyHandles.ContainsKey(reference.AssetGUID))
+                enemyHandles.Add(reference.AssetGUID, Addressables.LoadAssetAsync<GameObject>(reference));
+        }
+
+        waveNeeds.Clear();
+        foreach (var group in groups)
+        {
+            var guid = group.prefabRef.AssetGUID;
+            var handle = enemyHandles[guid];
+            if (!handle.IsDone) yield return handle;
+            if (handle.Status != AsyncOperationStatus.Succeeded || handle.Result == null)
+            {
+                preparationFailed = true;
+                Debug.LogError($"第 {index + 1} 波敌人加载失败，GUID {guid}。{handle.OperationException}", this);
+                yield break;
+            }
+
+            var prefab = handle.Result;
+            if (!prefab.activeSelf || !prefab.TryGetComponent(out group.prefab) || !prefab.GetComponent<Health>())
+            {
+                preparationFailed = true;
+                Debug.LogError($"第 {index + 1} 波的 {prefab.name} 需要启用并挂载 Enemy 和 Health。", this);
+                yield break;
+            }
+
+            waveNeeds.TryGetValue(prefab, out int count);
+            waveNeeds[prefab] = count + group.count;
+        }
+
+        yield return FillPool(includeRented: true);
+        if (!preparationFailed) preparedWave = index;
+    }
+
+    IEnumerator FillPool(bool includeRented)
+    {
+        var pool = PoolManager.Instance;
+        foreach (var entry in waveNeeds)
+        {
+            int missing = entry.Value - pool.CountInstances(entry.Key, includeRented);
+            if (missing <= 0) continue;
+
+            warmup = pool.CreateInactiveAsync(entry.Key, missing);
+            if (!warmup.isDone) yield return warmup;
+            var instances = warmup.Result;
+            warmup = null;
+            if (instances == null || instances.Length != missing)
+            {
+                preparationFailed = true;
+                Debug.LogError($"预热 {entry.Key.name} 失败，需要 {missing} 个实例。", this);
+                yield break;
+            }
+            pool.StorePrewarmed(entry.Key, instances);
+        }
+    }
+
+    void CancelWarmup()
+    {
+        if (warmup != null && !warmup.isDone) warmup.Cancel();
+        warmup = null;
+    }
+
+    void ReleaseEnemies()
+    {
+        foreach (var handle in enemyHandles.Values)
+            if (handle.IsValid()) Addressables.Release(handle);
+        enemyHandles.Clear();
     }
 
     bool ValidateSetup()
@@ -132,38 +231,14 @@ public class BattleManager : MonoBehaviour
         for (int i = 0; i < TotalWaves; i++)
         {
             var groups = waves[i].enemyGroups;
-            if (groups.Count == 0 || groups.Exists(g => g.prefab == null || g.count < 1 ||
-                !g.prefab.gameObject.activeSelf || !g.prefab.GetComponent<Health>()))
+            if (groups.Count == 0 || groups.Exists(g => g == null || g.count < 1 ||
+                g.prefabRef == null || !g.prefabRef.RuntimeKeyIsValid()))
             {
-                Debug.LogError($"第 {i + 1} 波配置无效。请指定已启用且带 Health 的敌人预制体，数量至少为 1。", this);
+                Debug.LogError($"第 {i + 1} 波配置无效。请指定有效的敌人资源引用，数量至少为 1。", this);
                 return false;
             }
         }
         return true;
-    }
-
-    void PrewarmEnemies()
-    {
-        // 按预制体统计单波最大的需求量，同一波的同类分组需要相加。
-        var peakCounts = new Dictionary<Enemy, int>();
-        foreach (var wave in waves)
-        {
-            var waveCounts = new Dictionary<Enemy, int>();
-            foreach (var group in wave.enemyGroups)
-            {
-                waveCounts.TryGetValue(group.prefab, out int count);
-                waveCounts[group.prefab] = count + group.count;
-            }
-
-            foreach (var entry in waveCounts)
-            {
-                peakCounts.TryGetValue(entry.Key, out int peak);
-                peakCounts[entry.Key] = Mathf.Max(peak, entry.Value);
-            }
-        }
-
-        foreach (var entry in peakCounts)
-            PoolManager.Instance.Prewarm(entry.Key.gameObject, entry.Value);
     }
 
     bool TryGetSpawnPosition(out Vector3 position)
@@ -213,12 +288,15 @@ public class BattleManager : MonoBehaviour
     void LoseBattle()
     {
         IsDefeat = true;
+        CancelWarmup();
         StopAllCoroutines();
         Debug.Log("玩家阵亡，停止刷新。", this);
     }
 
     void OnDestroy()
     {
+        CancelWarmup();
         if (player != null) player.OnDeath -= LoseBattle;
+        ReleaseEnemies();
     }
 }

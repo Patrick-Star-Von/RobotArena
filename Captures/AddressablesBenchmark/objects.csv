@@ -1,0 +1,1534 @@
+﻿trial,type,name,instanceId,bytes
+A1,Texture2D,Microsoft YaHei UI,-126,262720
+A1,Texture2D,Microsoft YaHei UI,-120,131648
+A1,Texture2D,UnityNHxRoughness,-56,66112
+A1,Texture2D,UnityDitherMask2D,-52,1088
+A1,Texture2D,UnityDitherMask,-50,608
+A1,Texture2D,UnityDefault2D,-40,2624
+A1,Texture2D,UnityAttenuation,-36,4672
+A1,Texture2D,UnityHalo,-34,8768
+A1,Texture2D,UnityGrayscaleRamp,-32,4672
+A1,Texture2D,UnityLinearGrey,-30,704
+A1,Texture2D,UnityGrey,-28,704
+A1,Texture2D,UnityRed,-26,744
+A1,Texture2D,UnityRandomRotation,-24,2624
+A1,Texture2D,UnityBlack,-22,704
+A1,Texture2D,UnityWhite,-20,704
+A1,Texture2D,UnityNormalMap,-18,704
+A1,Texture2D,Invalidated,6,2559
+A1,Texture2D,Soft,128,22325
+A1,Texture2D,Font Texture,136,66016
+A1,Texture2D,Splash Screen Unity Logo,7532,2796751
+A1,Texture2D,LDR_LLL1_9,7534,767
+A1,Texture2D,Medium01,7536,262655
+A1,Texture2D,LDR_LLL1_23,7538,767
+A1,Texture2D,LDR_LLL1_2,7540,767
+A1,Texture2D,LDR_LLL1_17,7542,767
+A1,Texture2D,LDR_LLL1_31,7544,767
+A1,Texture2D,LDR_LLL1_25,7546,767
+A1,Texture2D,LDR_LLL1_4,7548,767
+A1,Texture2D,LDR_LLL1_6,7550,767
+A1,Texture2D,LDR_LLL1_14,7552,767
+A1,Texture2D,LDR_LLL1_15,7554,767
+A1,Texture2D,Medium05,7556,262655
+A1,Texture2D,SearchTex,7558,1535
+A1,Texture2D,Large02,7560,262655
+A1,Texture2D,Thin01,7562,262655
+A1,Texture2D,LDR_LLL1_3,7564,767
+A1,Texture2D,LDR_LLL1_0,7566,767
+A1,Texture2D,LDR_LLL1_30,7568,767
+A1,Texture2D,LDR_LLL1_10,7570,767
+A1,Texture2D,Medium03,7572,262655
+A1,Texture2D,LDR_LLL1_16,7574,767
+A1,Texture2D,LDR_LLL1_24,7576,767
+A1,Texture2D,Medium06,7578,262655
+A1,Texture2D,Medium04,7580,262655
+A1,Texture2D,LDR_LLL1_12,7582,767
+A1,Texture2D,LDR_LLL1_7,7584,767
+A1,Texture2D,LDR_LLL1_27,7586,767
+A1,Texture2D,LDR_LLL1_20,7588,767
+A1,Texture2D,LDR_LLL1_26,7590,767
+A1,Texture2D,AreaTex,7592,358911
+A1,Texture2D,LDR_LLL1_18,7594,767
+A1,Texture2D,LDR_LLL1_19,7596,767
+A1,Texture2D,LDR_LLL1_1,7598,767
+A1,Texture2D,LDR_LLL1_13,7600,767
+A1,Texture2D,LDR_LLL1_21,7602,767
+A1,Texture2D,Thin02,7604,262655
+A1,Texture2D,LDR_LLL1_0,7606,4607
+A1,Texture2D,LDR_LLL1_5,7608,767
+A1,Texture2D,LDR_LLL1_8,7610,767
+A1,Texture2D,Medium02,7612,262655
+A1,Texture2D,LDR_LLL1_22,7614,767
+A1,Texture2D,BayerMatrix,7616,527
+A1,Texture2D,LDR_LLL1_29,7618,767
+A1,Texture2D,LDR_LLL1_11,7620,767
+A1,Texture2D,Large01,7622,262655
+A1,Texture2D,LDR_LLL1_28,7624,767
+A1,Texture2D,FantasyRivals_Texture_01_A,7836,2796722
+A1,Texture2D,PolygonScifi_01_A,7838,2796722
+A1,Texture2D,FantasyRivals_Texture_01_A,11106,2796784
+A1,Texture2D,Font Texture,11254,66016
+A1,Texture2D,PolygonScifi_01_A,11544,2796784
+A1,Texture2D,Font Texture,11752,66016
+A1,Texture2D,FantasyRivals_Texture_01_A,12112,2796784
+A1,Texture2D,Font Texture,12274,66016
+A1,Material,Microsoft YaHei UI,-128,912
+A1,Material,Microsoft YaHei UI,-122,912
+A1,Material,Hidden/BlitCopy,-112,2152
+A1,Material,Default UI Material,-110,2376
+A1,Material,SplashScreen-Foreground,-84,2592
+A1,Material,SplashScreen-Background,-82,2096
+A1,Material,Sprites/Mask,-68,2512
+A1,Material,,-60,1832
+A1,Material,Sprites-Default,98,2928
+A1,Material,Font Material,130,2256
+A1,Material,Default-Skybox,7632,2496
+A1,Material,M_BladeTrail,7778,1832
+A1,Material,M_Player,7780,8896
+A1,Material,M_Rival,7782,4928
+A1,Material,amber,7784,8992
+A1,Material,beam,7786,3696
+A1,Material,carbon,7788,8992
+A1,Material,coal,7790,3696
+A1,Material,cool,7792,8992
+A1,Material,deck,7794,8992
+A1,Material,edge,7796,8992
+A1,Material,ember,7798,8992
+A1,Material,fire,7800,3696
+A1,Material,glow,7802,3696
+A1,Material,honey,7804,8992
+A1,Material,ink,7806,3696
+A1,Material,inlay,7808,8992
+A1,Material,iron,7810,8992
+A1,Material,laser,7812,3696
+A1,Material,lip,7814,8992
+A1,Material,orange,7816,8992
+A1,Material,rail,7818,8992
+A1,Material,rust,7820,8992
+A1,Material,seam,7822,8992
+A1,Material,shadow,7824,8992
+A1,Material,sheet,7826,8992
+A1,Material,teal,7828,8992
+A1,Material,void,7830,8992
+A1,Material,white,7832,8992
+A1,Material,worn,7834,8992
+A1,Material,Font Material,11056,2256
+A1,Material,M_Rival,11230,4928
+A1,Material,Font Material,11496,2256
+A1,Material,M_SniperAim,11502,3696
+A1,Material,M_SniperDissolve,11838,4928
+A1,Material,Default-Material,11898,6288
+A1,Material,M_SniperProjectile,11988,3696
+A1,Material,Font Material,12070,2256
+A1,Material,M_Rival,12240,4928
+A1,Material,M_BladeTrail,12436,1832
+A1,Mesh,,-2388,1360
+A1,Mesh,,-2386,1360
+A1,Mesh,,-2384,1360
+A1,Mesh,,-2382,1360
+A1,Mesh,,-2380,1360
+A1,Mesh,,-2378,1360
+A1,Mesh,Blade Trail (Runtime),-130,1128
+A1,Mesh,Shared UI Mesh,-108,1588
+A1,Mesh,Sphere,142,68040
+A1,Mesh,Crusher,7840,153648
+A1,Mesh,Deck,7842,1015224
+A1,Mesh,FanPod,7844,212304
+A1,Mesh,LandingMark,7846,197472
+A1,Mesh,Manifold,7848,147440
+A1,Mesh,RamCover,7850,85688
+A1,Mesh,Roller,7852,182240
+A1,Mesh,SideGuard,7854,45896
+A1,Mesh,Substructure,7856,1554304
+A1,Mesh,Wayfinding,7858,133880
+A1,Mesh,SM_Wep_BarbarianGiant_01,7860,73638
+A1,Mesh,Character_Muscle_Male_01,7862,1017296
+A1,Mesh,Character_Robot_01,11336,1544348
+A1,Mesh,Character_Alien_Male_01,11440,869304
+A1,Mesh,Character_Rich_Female_01,11454,721460
+A1,Mesh,Character_Cyber_Male_01,11530,981980
+A1,Mesh,Character_Monk_Male_01,11556,664504
+A1,Mesh,Character_Android_Female_01,11586,896216
+A1,Mesh,Character_Augmented_Male_01,11598,1452632
+A1,Mesh,Character_CyborgNinja_01,11626,709128
+A1,Mesh,Character_Hologram_Female_01,11656,714580
+A1,Mesh,Character_CyberPunk_Male_01,11672,1079056
+A1,Mesh,Character_Garbage_Male_01,11676,955456
+A1,Mesh,Character_Medical_Male_01,11680,1080352
+A1,Mesh,Character_Cop_01,11690,805944
+A1,Mesh,SM_Wep_Sniper_Plasma_02,11704,93630
+A1,Mesh,SM_Wep_Sniper_Plasma_Trigger_01,11712,7336
+A1,Mesh,Character_Junky_Female_01,11820,1351276
+A1,Mesh,Character_Muscle_Male_01,11858,1017296
+A1,Mesh,Character_Robot_01,11886,1544348
+A1,Mesh,Character_Cyber_Female_01,11890,1050028
+A1,Mesh,Character_Alien_Male_02,11896,1030960
+A1,Mesh,Character_Junky_Male_01,11938,1138416
+A1,Mesh,Character_Hacker_Female_01,11942,1014012
+A1,Mesh,Character_Rich_Male_01,11972,746692
+A1,Mesh,SM_Wep_BigOrk_01,12338,88644
+A1,Mesh,Character_MechanicalGolem_01,12368,1885060
+A1,AudioClip,FeelBarbariansAttack4,7910,80495
+A1,AudioClip,FeelBarbariansAttack1,7912,81992
+A1,AudioClip,FootstepGravel1,7914,76011
+A1,AudioClip,CombatPunch1,7916,26116
+A1,AudioClip,FeelStrikeBgMusic,7918,24963844
+A1,AudioClip,FeelBarbarianHit,7920,54480
+A1,AudioClip,FeelBarbariansAttack3,7922,76896
+A1,AudioClip,FeelBarbariansAttack2,7924,118008
+A1,AudioClip,FeelDuckWoosh,7926,48432
+A1,AudioClip,FootstepGravel3,7928,33876
+A1,AudioClip,FootstepGravel2,7930,37642
+A1,AudioClip,CombatPunch2,7932,35822
+A1,AudioClip,FeelBarbariansAttack5,7934,37056
+A1,AudioClip,FootstepGravel3,11136,36080
+A1,AudioClip,ImpactMetal1,11242,218572
+A1,AudioClip,FootstepGravel2,11276,37638
+A1,AudioClip,BulletMetal1,11300,55690
+A1,AudioClip,FeelBarbariansAttack4,11316,45956
+A1,AudioClip,FootstepGravel1,11358,44064
+A1,AudioClip,ScifiGunshot1,11570,38480
+A1,AudioClip,FootstepGravel3,11604,33872
+A1,AudioClip,CombatPunch2,11624,35818
+A1,AudioClip,FootstepGravel2,11794,37638
+A1,AudioClip,BulletMetal1,11840,55502
+A1,AudioClip,FootstepGravel1,11912,44064
+A1,AudioClip,FeelBarbariansAttack3,12034,79100
+A1,AudioClip,FeelBarbariansAttack1,12084,81988
+A1,AudioClip,FeelBarbariansAttack2,12152,118004
+A1,AudioClip,FootstepGravel3,12154,33872
+A1,AudioClip,ImpactMetal1,12260,218384
+A1,AudioClip,FeelBarbarianHit,12262,54476
+A1,AudioClip,FootstepGravel2,12302,37638
+A1,AudioClip,FootstepGravel1,12386,44064
+A1,Shader,Sprites/Default,38,42252
+A1,Shader,UI/Default,40,46054
+A1,Shader,Hidden/BlitCopy,48,25757
+A1,Shader,Hidden/Internal-GUITexture,64,43838
+A1,Shader,Sprites/Mask,80,39851
+A1,Shader,Hidden/InternalErrorShader,108,101436
+A1,Shader,Hidden/Internal-Loading,114,35258
+A1,Shader,GUI/Text Shader,132,37178
+A1,Shader,Skybox/Procedural,286,52662
+A1,Shader,Hidden/Universal Render Pipeline/ObjectMotionVectors,288,26755
+A1,Shader,Hidden/Universal Render Pipeline/LutBuilderLdr,290,34333
+A1,Shader,Hidden/Core/FallbackError,292,25637
+A1,Shader,Hidden/Universal Render Pipeline/CameraMotionBlur,294,70090
+A1,Shader,Hidden/Universal Render Pipeline/Blit,296,26734
+A1,Shader,Universal Render Pipeline/Unlit,298,77544
+A1,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass,300,99286
+A1,Shader,Hidden/Universal Render Pipeline/TemporalAA,302,225985
+A1,Shader,Hidden/Universal Render Pipeline/Scaling Setup,304,33533
+A1,Shader,Universal Render Pipeline/Lit,306,276565
+A1,Shader,Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling,308,34769
+A1,Shader,Hidden/Universal Render Pipeline/StencilDeferred,310,15880
+A1,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit,312,135995
+A1,Shader,Hidden/Universal Render Pipeline/GaussianDepthOfField,314,111784
+A1,Shader,Hidden/Universal Render Pipeline/Debug/DebugReplacement,316,26387
+A1,Shader,Hidden/Universal/BlitHDROverlay,318,6203
+A1,Shader,Hidden/Universal Render Pipeline/LutBuilderHdr,320,62408
+A1,Shader,Hidden/Universal Render Pipeline/Sampling,322,25242
+A1,Shader,Hidden/Universal Render Pipeline/LensFlareDataDriven,324,258290
+A1,Shader,Hidden/Universal/CoreBlit,326,610485
+A1,Shader,Hidden/Universal Render Pipeline/FallbackError,328,25700
+A1,Shader,Hidden/Universal/CoreBlitColorAndDepth,330,50698
+A1,Shader,Hidden/Universal Render Pipeline/CameraMotionVectors,332,25243
+A1,Shader,RobotArena/BladeTrail,334,25161
+A1,Shader,Hidden/Universal Render Pipeline/UberPost,336,6375289
+A1,Shader,Hidden/Universal Render Pipeline/Bloom,338,125746
+A1,Shader,Hidden/Universal Render Pipeline/BokehDepthOfField,340,198456
+A1,Shader,Hidden/Universal Render Pipeline/FinalPost,342,426727
+A1,Shader,Hidden/Universal Render Pipeline/CopyDepth,344,53961
+A1,Shader,Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing,346,110726
+A1,Shader,Hidden/Universal Render Pipeline/Stop NaN,348,24749
+A1,Shader,Hidden/Universal/HDRDebugView,350,57516
+A1,Shader,Hidden/Universal Render Pipeline/MaterialError,352,24190
+A1,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass,354,116922
+A1,Shader,Hidden/Shader Graph/FallbackError,356,24583
+A1,Shader,Hidden/Universal Render Pipeline/PaniniProjection,358,29979
+A1,Shader,Hidden/Universal Render Pipeline/FallbackLoading,360,24310
+A1,Shader,Shader Graphs/SG_RobotDissolve,7864,189075
+A1,Shader,Shader Graphs/SG_RobotDissolve,11272,188983
+A1,Shader,Hidden/Shader Graph/FallbackError,11286,24569
+A1,Shader,Hidden/Core/FallbackError,11476,24885
+A1,Shader,Universal Render Pipeline/Unlit,11694,77544
+A1,Shader,Hidden/Universal Render Pipeline/FallbackError,11772,24900
+A1,Shader,Shader Graphs/SG_RobotDissolve,11788,188983
+A1,Shader,Hidden/Shader Graph/FallbackError,11824,24569
+A1,Shader,Standard,12002,535892
+A1,Shader,Legacy Shaders/VertexLit,12004,91653
+A1,Shader,Shader Graphs/SG_RobotDissolve,12296,282196
+A1,Shader,Hidden/Shader Graph/FallbackError,12322,24569
+A1,Shader,RobotArena/BladeTrail,12402,25161
+A1,Font,Microsoft YaHei UI,-124,10724
+A1,Font,Microsoft YaHei UI,-118,992
+A1,Font,LegacyRuntime,134,2460
+A1,Font,Lato-Black,11146,616016
+A1,Font,Lato-Black,11612,616016
+A1,Font,Lato-Black,12160,616016
+A2,Texture2D,Microsoft YaHei UI,-126,262720
+A2,Texture2D,Microsoft YaHei UI,-120,131648
+A2,Texture2D,UnityNHxRoughness,-56,66112
+A2,Texture2D,UnityDitherMask2D,-52,1088
+A2,Texture2D,UnityDitherMask,-50,608
+A2,Texture2D,UnityDefault2D,-40,2624
+A2,Texture2D,UnityAttenuation,-36,4672
+A2,Texture2D,UnityHalo,-34,8768
+A2,Texture2D,UnityGrayscaleRamp,-32,4672
+A2,Texture2D,UnityLinearGrey,-30,704
+A2,Texture2D,UnityGrey,-28,704
+A2,Texture2D,UnityRed,-26,744
+A2,Texture2D,UnityRandomRotation,-24,2624
+A2,Texture2D,UnityBlack,-22,704
+A2,Texture2D,UnityWhite,-20,704
+A2,Texture2D,UnityNormalMap,-18,704
+A2,Texture2D,Invalidated,6,2559
+A2,Texture2D,Soft,128,22325
+A2,Texture2D,Font Texture,136,66016
+A2,Texture2D,Splash Screen Unity Logo,7532,2796751
+A2,Texture2D,LDR_LLL1_9,7534,767
+A2,Texture2D,Medium01,7536,262655
+A2,Texture2D,LDR_LLL1_23,7538,767
+A2,Texture2D,LDR_LLL1_2,7540,767
+A2,Texture2D,LDR_LLL1_17,7542,767
+A2,Texture2D,LDR_LLL1_31,7544,767
+A2,Texture2D,LDR_LLL1_25,7546,767
+A2,Texture2D,LDR_LLL1_4,7548,767
+A2,Texture2D,LDR_LLL1_6,7550,767
+A2,Texture2D,LDR_LLL1_14,7552,767
+A2,Texture2D,LDR_LLL1_15,7554,767
+A2,Texture2D,Medium05,7556,262655
+A2,Texture2D,SearchTex,7558,1535
+A2,Texture2D,Large02,7560,262655
+A2,Texture2D,Thin01,7562,262655
+A2,Texture2D,LDR_LLL1_3,7564,767
+A2,Texture2D,LDR_LLL1_0,7566,767
+A2,Texture2D,LDR_LLL1_30,7568,767
+A2,Texture2D,LDR_LLL1_10,7570,767
+A2,Texture2D,Medium03,7572,262655
+A2,Texture2D,LDR_LLL1_16,7574,767
+A2,Texture2D,LDR_LLL1_24,7576,767
+A2,Texture2D,Medium06,7578,262655
+A2,Texture2D,Medium04,7580,262655
+A2,Texture2D,LDR_LLL1_12,7582,767
+A2,Texture2D,LDR_LLL1_7,7584,767
+A2,Texture2D,LDR_LLL1_27,7586,767
+A2,Texture2D,LDR_LLL1_20,7588,767
+A2,Texture2D,LDR_LLL1_26,7590,767
+A2,Texture2D,AreaTex,7592,358911
+A2,Texture2D,LDR_LLL1_18,7594,767
+A2,Texture2D,LDR_LLL1_19,7596,767
+A2,Texture2D,LDR_LLL1_1,7598,767
+A2,Texture2D,LDR_LLL1_13,7600,767
+A2,Texture2D,LDR_LLL1_21,7602,767
+A2,Texture2D,Thin02,7604,262655
+A2,Texture2D,LDR_LLL1_0,7606,4607
+A2,Texture2D,LDR_LLL1_5,7608,767
+A2,Texture2D,LDR_LLL1_8,7610,767
+A2,Texture2D,Medium02,7612,262655
+A2,Texture2D,LDR_LLL1_22,7614,767
+A2,Texture2D,BayerMatrix,7616,527
+A2,Texture2D,LDR_LLL1_29,7618,767
+A2,Texture2D,LDR_LLL1_11,7620,767
+A2,Texture2D,Large01,7622,262655
+A2,Texture2D,LDR_LLL1_28,7624,767
+A2,Texture2D,FantasyRivals_Texture_01_A,7836,2796722
+A2,Texture2D,PolygonScifi_01_A,7838,2796722
+A2,Texture2D,FantasyRivals_Texture_01_A,11106,2796784
+A2,Texture2D,Font Texture,11254,66016
+A2,Texture2D,PolygonScifi_01_A,11544,2796784
+A2,Texture2D,Font Texture,11752,66016
+A2,Texture2D,FantasyRivals_Texture_01_A,12112,2796784
+A2,Texture2D,Font Texture,12274,66016
+A2,Material,Microsoft YaHei UI,-128,912
+A2,Material,Microsoft YaHei UI,-122,912
+A2,Material,Hidden/BlitCopy,-112,2152
+A2,Material,Default UI Material,-110,2376
+A2,Material,SplashScreen-Foreground,-84,2592
+A2,Material,SplashScreen-Background,-82,2096
+A2,Material,Sprites/Mask,-68,2512
+A2,Material,,-60,1832
+A2,Material,Sprites-Default,98,2928
+A2,Material,Font Material,130,2256
+A2,Material,Default-Skybox,7632,2496
+A2,Material,M_BladeTrail,7778,1832
+A2,Material,M_Player,7780,8896
+A2,Material,M_Rival,7782,4928
+A2,Material,amber,7784,8992
+A2,Material,beam,7786,3696
+A2,Material,carbon,7788,8992
+A2,Material,coal,7790,3696
+A2,Material,cool,7792,8992
+A2,Material,deck,7794,8992
+A2,Material,edge,7796,8992
+A2,Material,ember,7798,8992
+A2,Material,fire,7800,3696
+A2,Material,glow,7802,3696
+A2,Material,honey,7804,8992
+A2,Material,ink,7806,3696
+A2,Material,inlay,7808,8992
+A2,Material,iron,7810,8992
+A2,Material,laser,7812,3696
+A2,Material,lip,7814,8992
+A2,Material,orange,7816,8992
+A2,Material,rail,7818,8992
+A2,Material,rust,7820,8992
+A2,Material,seam,7822,8992
+A2,Material,shadow,7824,8992
+A2,Material,sheet,7826,8992
+A2,Material,teal,7828,8992
+A2,Material,void,7830,8992
+A2,Material,white,7832,8992
+A2,Material,worn,7834,8992
+A2,Material,Font Material,11056,2256
+A2,Material,M_Rival,11230,4928
+A2,Material,Font Material,11496,2256
+A2,Material,M_SniperAim,11502,3696
+A2,Material,M_SniperDissolve,11838,4928
+A2,Material,Default-Material,11898,6288
+A2,Material,M_SniperProjectile,11988,3696
+A2,Material,Font Material,12070,2256
+A2,Material,M_Rival,12240,4928
+A2,Material,M_BladeTrail,12436,1832
+A2,Mesh,,-2388,1360
+A2,Mesh,,-2386,1360
+A2,Mesh,,-2384,1360
+A2,Mesh,,-2382,1360
+A2,Mesh,,-2380,1360
+A2,Mesh,,-2378,1360
+A2,Mesh,Blade Trail (Runtime),-130,1128
+A2,Mesh,Shared UI Mesh,-108,1588
+A2,Mesh,Sphere,142,68040
+A2,Mesh,Crusher,7840,153648
+A2,Mesh,Deck,7842,1015224
+A2,Mesh,FanPod,7844,212304
+A2,Mesh,LandingMark,7846,197472
+A2,Mesh,Manifold,7848,147440
+A2,Mesh,RamCover,7850,85688
+A2,Mesh,Roller,7852,182240
+A2,Mesh,SideGuard,7854,45896
+A2,Mesh,Substructure,7856,1554304
+A2,Mesh,Wayfinding,7858,133880
+A2,Mesh,SM_Wep_BarbarianGiant_01,7860,73638
+A2,Mesh,Character_Muscle_Male_01,7862,1017296
+A2,Mesh,Character_Robot_01,11336,1544348
+A2,Mesh,Character_Alien_Male_01,11440,869304
+A2,Mesh,Character_Rich_Female_01,11454,721460
+A2,Mesh,Character_Cyber_Male_01,11530,981980
+A2,Mesh,Character_Monk_Male_01,11556,664504
+A2,Mesh,Character_Android_Female_01,11586,896216
+A2,Mesh,Character_Augmented_Male_01,11598,1452632
+A2,Mesh,Character_CyborgNinja_01,11626,709128
+A2,Mesh,Character_Hologram_Female_01,11656,714580
+A2,Mesh,Character_CyberPunk_Male_01,11672,1079056
+A2,Mesh,Character_Garbage_Male_01,11676,955456
+A2,Mesh,Character_Medical_Male_01,11680,1080352
+A2,Mesh,Character_Cop_01,11690,805944
+A2,Mesh,SM_Wep_Sniper_Plasma_02,11704,93630
+A2,Mesh,SM_Wep_Sniper_Plasma_Trigger_01,11712,7336
+A2,Mesh,Character_Junky_Female_01,11820,1351276
+A2,Mesh,Character_Muscle_Male_01,11858,1017296
+A2,Mesh,Character_Robot_01,11886,1544348
+A2,Mesh,Character_Cyber_Female_01,11890,1050028
+A2,Mesh,Character_Alien_Male_02,11896,1030960
+A2,Mesh,Character_Junky_Male_01,11938,1138416
+A2,Mesh,Character_Hacker_Female_01,11942,1014012
+A2,Mesh,Character_Rich_Male_01,11972,746692
+A2,Mesh,SM_Wep_BigOrk_01,12338,88644
+A2,Mesh,Character_MechanicalGolem_01,12368,1885060
+A2,AudioClip,FeelBarbariansAttack4,7910,80495
+A2,AudioClip,FeelBarbariansAttack1,7912,81992
+A2,AudioClip,FootstepGravel1,7914,76011
+A2,AudioClip,CombatPunch1,7916,26116
+A2,AudioClip,FeelStrikeBgMusic,7918,24963844
+A2,AudioClip,FeelBarbarianHit,7920,54480
+A2,AudioClip,FeelBarbariansAttack3,7922,76896
+A2,AudioClip,FeelBarbariansAttack2,7924,118008
+A2,AudioClip,FeelDuckWoosh,7926,48432
+A2,AudioClip,FootstepGravel3,7928,33876
+A2,AudioClip,FootstepGravel2,7930,37642
+A2,AudioClip,CombatPunch2,7932,35822
+A2,AudioClip,FeelBarbariansAttack5,7934,37056
+A2,AudioClip,FootstepGravel3,11136,36080
+A2,AudioClip,ImpactMetal1,11242,218572
+A2,AudioClip,FootstepGravel2,11276,37638
+A2,AudioClip,BulletMetal1,11300,55690
+A2,AudioClip,FeelBarbariansAttack4,11316,45956
+A2,AudioClip,FootstepGravel1,11358,44064
+A2,AudioClip,ScifiGunshot1,11570,38480
+A2,AudioClip,FootstepGravel3,11604,33872
+A2,AudioClip,CombatPunch2,11624,35818
+A2,AudioClip,FootstepGravel2,11794,37638
+A2,AudioClip,BulletMetal1,11840,55502
+A2,AudioClip,FootstepGravel1,11912,44064
+A2,AudioClip,FeelBarbariansAttack3,12034,79100
+A2,AudioClip,FeelBarbariansAttack1,12084,81988
+A2,AudioClip,FeelBarbariansAttack2,12152,118004
+A2,AudioClip,FootstepGravel3,12154,33872
+A2,AudioClip,ImpactMetal1,12260,218384
+A2,AudioClip,FeelBarbarianHit,12262,54476
+A2,AudioClip,FootstepGravel2,12302,37638
+A2,AudioClip,FootstepGravel1,12386,44064
+A2,Shader,Sprites/Default,38,42252
+A2,Shader,UI/Default,40,46054
+A2,Shader,Hidden/BlitCopy,48,25757
+A2,Shader,Hidden/Internal-GUITexture,64,43838
+A2,Shader,Sprites/Mask,80,39851
+A2,Shader,Hidden/InternalErrorShader,108,101436
+A2,Shader,Hidden/Internal-Loading,114,35258
+A2,Shader,GUI/Text Shader,132,37178
+A2,Shader,Skybox/Procedural,286,52662
+A2,Shader,Hidden/Universal Render Pipeline/ObjectMotionVectors,288,26755
+A2,Shader,Hidden/Universal Render Pipeline/LutBuilderLdr,290,34333
+A2,Shader,Hidden/Core/FallbackError,292,25637
+A2,Shader,Hidden/Universal Render Pipeline/CameraMotionBlur,294,70090
+A2,Shader,Hidden/Universal Render Pipeline/Blit,296,26734
+A2,Shader,Universal Render Pipeline/Unlit,298,77544
+A2,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass,300,99286
+A2,Shader,Hidden/Universal Render Pipeline/TemporalAA,302,225985
+A2,Shader,Hidden/Universal Render Pipeline/Scaling Setup,304,33533
+A2,Shader,Universal Render Pipeline/Lit,306,276565
+A2,Shader,Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling,308,34769
+A2,Shader,Hidden/Universal Render Pipeline/StencilDeferred,310,15880
+A2,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit,312,135995
+A2,Shader,Hidden/Universal Render Pipeline/GaussianDepthOfField,314,111784
+A2,Shader,Hidden/Universal Render Pipeline/Debug/DebugReplacement,316,26387
+A2,Shader,Hidden/Universal/BlitHDROverlay,318,6203
+A2,Shader,Hidden/Universal Render Pipeline/LutBuilderHdr,320,62408
+A2,Shader,Hidden/Universal Render Pipeline/Sampling,322,25242
+A2,Shader,Hidden/Universal Render Pipeline/LensFlareDataDriven,324,258290
+A2,Shader,Hidden/Universal/CoreBlit,326,610485
+A2,Shader,Hidden/Universal Render Pipeline/FallbackError,328,25700
+A2,Shader,Hidden/Universal/CoreBlitColorAndDepth,330,50698
+A2,Shader,Hidden/Universal Render Pipeline/CameraMotionVectors,332,25243
+A2,Shader,RobotArena/BladeTrail,334,25161
+A2,Shader,Hidden/Universal Render Pipeline/UberPost,336,6375289
+A2,Shader,Hidden/Universal Render Pipeline/Bloom,338,125746
+A2,Shader,Hidden/Universal Render Pipeline/BokehDepthOfField,340,198456
+A2,Shader,Hidden/Universal Render Pipeline/FinalPost,342,426727
+A2,Shader,Hidden/Universal Render Pipeline/CopyDepth,344,53961
+A2,Shader,Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing,346,110726
+A2,Shader,Hidden/Universal Render Pipeline/Stop NaN,348,24749
+A2,Shader,Hidden/Universal/HDRDebugView,350,57516
+A2,Shader,Hidden/Universal Render Pipeline/MaterialError,352,24190
+A2,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass,354,116922
+A2,Shader,Hidden/Shader Graph/FallbackError,356,24583
+A2,Shader,Hidden/Universal Render Pipeline/PaniniProjection,358,29979
+A2,Shader,Hidden/Universal Render Pipeline/FallbackLoading,360,24310
+A2,Shader,Shader Graphs/SG_RobotDissolve,7864,189075
+A2,Shader,Shader Graphs/SG_RobotDissolve,11272,188983
+A2,Shader,Hidden/Shader Graph/FallbackError,11286,24569
+A2,Shader,Hidden/Core/FallbackError,11476,24885
+A2,Shader,Universal Render Pipeline/Unlit,11694,77544
+A2,Shader,Hidden/Universal Render Pipeline/FallbackError,11772,24900
+A2,Shader,Shader Graphs/SG_RobotDissolve,11788,188983
+A2,Shader,Hidden/Shader Graph/FallbackError,11824,24569
+A2,Shader,Standard,12002,535892
+A2,Shader,Legacy Shaders/VertexLit,12004,91653
+A2,Shader,Shader Graphs/SG_RobotDissolve,12296,282196
+A2,Shader,Hidden/Shader Graph/FallbackError,12322,24569
+A2,Shader,RobotArena/BladeTrail,12402,25161
+A2,Font,Microsoft YaHei UI,-124,10684
+A2,Font,Microsoft YaHei UI,-118,992
+A2,Font,LegacyRuntime,134,2460
+A2,Font,Lato-Black,11146,616016
+A2,Font,Lato-Black,11612,616016
+A2,Font,Lato-Black,12160,616016
+A3,Texture2D,Microsoft YaHei UI,-126,262720
+A3,Texture2D,Microsoft YaHei UI,-120,131648
+A3,Texture2D,UnityNHxRoughness,-56,66112
+A3,Texture2D,UnityDitherMask2D,-52,1088
+A3,Texture2D,UnityDitherMask,-50,608
+A3,Texture2D,UnityDefault2D,-40,2624
+A3,Texture2D,UnityAttenuation,-36,4672
+A3,Texture2D,UnityHalo,-34,8768
+A3,Texture2D,UnityGrayscaleRamp,-32,4672
+A3,Texture2D,UnityLinearGrey,-30,704
+A3,Texture2D,UnityGrey,-28,704
+A3,Texture2D,UnityRed,-26,744
+A3,Texture2D,UnityRandomRotation,-24,2624
+A3,Texture2D,UnityBlack,-22,704
+A3,Texture2D,UnityWhite,-20,704
+A3,Texture2D,UnityNormalMap,-18,704
+A3,Texture2D,Invalidated,6,2559
+A3,Texture2D,Soft,128,22325
+A3,Texture2D,Font Texture,136,66016
+A3,Texture2D,Splash Screen Unity Logo,7532,2796751
+A3,Texture2D,LDR_LLL1_9,7534,767
+A3,Texture2D,Medium01,7536,262655
+A3,Texture2D,LDR_LLL1_23,7538,767
+A3,Texture2D,LDR_LLL1_2,7540,767
+A3,Texture2D,LDR_LLL1_17,7542,767
+A3,Texture2D,LDR_LLL1_31,7544,767
+A3,Texture2D,LDR_LLL1_25,7546,767
+A3,Texture2D,LDR_LLL1_4,7548,767
+A3,Texture2D,LDR_LLL1_6,7550,767
+A3,Texture2D,LDR_LLL1_14,7552,767
+A3,Texture2D,LDR_LLL1_15,7554,767
+A3,Texture2D,Medium05,7556,262655
+A3,Texture2D,SearchTex,7558,1535
+A3,Texture2D,Large02,7560,262655
+A3,Texture2D,Thin01,7562,262655
+A3,Texture2D,LDR_LLL1_3,7564,767
+A3,Texture2D,LDR_LLL1_0,7566,767
+A3,Texture2D,LDR_LLL1_30,7568,767
+A3,Texture2D,LDR_LLL1_10,7570,767
+A3,Texture2D,Medium03,7572,262655
+A3,Texture2D,LDR_LLL1_16,7574,767
+A3,Texture2D,LDR_LLL1_24,7576,767
+A3,Texture2D,Medium06,7578,262655
+A3,Texture2D,Medium04,7580,262655
+A3,Texture2D,LDR_LLL1_12,7582,767
+A3,Texture2D,LDR_LLL1_7,7584,767
+A3,Texture2D,LDR_LLL1_27,7586,767
+A3,Texture2D,LDR_LLL1_20,7588,767
+A3,Texture2D,LDR_LLL1_26,7590,767
+A3,Texture2D,AreaTex,7592,358911
+A3,Texture2D,LDR_LLL1_18,7594,767
+A3,Texture2D,LDR_LLL1_19,7596,767
+A3,Texture2D,LDR_LLL1_1,7598,767
+A3,Texture2D,LDR_LLL1_13,7600,767
+A3,Texture2D,LDR_LLL1_21,7602,767
+A3,Texture2D,Thin02,7604,262655
+A3,Texture2D,LDR_LLL1_0,7606,4607
+A3,Texture2D,LDR_LLL1_5,7608,767
+A3,Texture2D,LDR_LLL1_8,7610,767
+A3,Texture2D,Medium02,7612,262655
+A3,Texture2D,LDR_LLL1_22,7614,767
+A3,Texture2D,BayerMatrix,7616,527
+A3,Texture2D,LDR_LLL1_29,7618,767
+A3,Texture2D,LDR_LLL1_11,7620,767
+A3,Texture2D,Large01,7622,262655
+A3,Texture2D,LDR_LLL1_28,7624,767
+A3,Texture2D,FantasyRivals_Texture_01_A,7836,2796722
+A3,Texture2D,PolygonScifi_01_A,7838,2796722
+A3,Texture2D,FantasyRivals_Texture_01_A,11106,2796784
+A3,Texture2D,Font Texture,11254,66016
+A3,Texture2D,PolygonScifi_01_A,11544,2796784
+A3,Texture2D,Font Texture,11752,66016
+A3,Texture2D,FantasyRivals_Texture_01_A,12112,2796784
+A3,Texture2D,Font Texture,12274,66016
+A3,Material,Microsoft YaHei UI,-128,912
+A3,Material,Microsoft YaHei UI,-122,912
+A3,Material,Hidden/BlitCopy,-112,2152
+A3,Material,Default UI Material,-110,2376
+A3,Material,SplashScreen-Foreground,-84,2592
+A3,Material,SplashScreen-Background,-82,2096
+A3,Material,Sprites/Mask,-68,2512
+A3,Material,,-60,1832
+A3,Material,Sprites-Default,98,2928
+A3,Material,Font Material,130,2256
+A3,Material,Default-Skybox,7632,2496
+A3,Material,M_BladeTrail,7778,1832
+A3,Material,M_Player,7780,8896
+A3,Material,M_Rival,7782,4928
+A3,Material,amber,7784,8992
+A3,Material,beam,7786,3696
+A3,Material,carbon,7788,8992
+A3,Material,coal,7790,3696
+A3,Material,cool,7792,8992
+A3,Material,deck,7794,8992
+A3,Material,edge,7796,8992
+A3,Material,ember,7798,8992
+A3,Material,fire,7800,3696
+A3,Material,glow,7802,3696
+A3,Material,honey,7804,8992
+A3,Material,ink,7806,3696
+A3,Material,inlay,7808,8992
+A3,Material,iron,7810,8992
+A3,Material,laser,7812,3696
+A3,Material,lip,7814,8992
+A3,Material,orange,7816,8992
+A3,Material,rail,7818,8992
+A3,Material,rust,7820,8992
+A3,Material,seam,7822,8992
+A3,Material,shadow,7824,8992
+A3,Material,sheet,7826,8992
+A3,Material,teal,7828,8992
+A3,Material,void,7830,8992
+A3,Material,white,7832,8992
+A3,Material,worn,7834,8992
+A3,Material,Font Material,11056,2256
+A3,Material,M_Rival,11230,4928
+A3,Material,Font Material,11496,2256
+A3,Material,M_SniperAim,11502,3696
+A3,Material,M_SniperDissolve,11838,4928
+A3,Material,Default-Material,11898,6288
+A3,Material,M_SniperProjectile,11988,3696
+A3,Material,Font Material,12070,2256
+A3,Material,M_Rival,12240,4928
+A3,Material,M_BladeTrail,12436,1832
+A3,Mesh,,-2388,1360
+A3,Mesh,,-2386,1360
+A3,Mesh,,-2384,1360
+A3,Mesh,,-2382,1360
+A3,Mesh,,-2380,1360
+A3,Mesh,,-2378,1360
+A3,Mesh,Blade Trail (Runtime),-130,1128
+A3,Mesh,Shared UI Mesh,-108,1588
+A3,Mesh,Sphere,142,68040
+A3,Mesh,Crusher,7840,153648
+A3,Mesh,Deck,7842,1015224
+A3,Mesh,FanPod,7844,212304
+A3,Mesh,LandingMark,7846,197472
+A3,Mesh,Manifold,7848,147440
+A3,Mesh,RamCover,7850,85688
+A3,Mesh,Roller,7852,182240
+A3,Mesh,SideGuard,7854,45896
+A3,Mesh,Substructure,7856,1554304
+A3,Mesh,Wayfinding,7858,133880
+A3,Mesh,SM_Wep_BarbarianGiant_01,7860,73638
+A3,Mesh,Character_Muscle_Male_01,7862,1017296
+A3,Mesh,Character_Robot_01,11336,1544348
+A3,Mesh,Character_Alien_Male_01,11440,869304
+A3,Mesh,Character_Rich_Female_01,11454,721460
+A3,Mesh,Character_Cyber_Male_01,11530,981980
+A3,Mesh,Character_Monk_Male_01,11556,664504
+A3,Mesh,Character_Android_Female_01,11586,896216
+A3,Mesh,Character_Augmented_Male_01,11598,1452632
+A3,Mesh,Character_CyborgNinja_01,11626,709128
+A3,Mesh,Character_Hologram_Female_01,11656,714580
+A3,Mesh,Character_CyberPunk_Male_01,11672,1079056
+A3,Mesh,Character_Garbage_Male_01,11676,955456
+A3,Mesh,Character_Medical_Male_01,11680,1080352
+A3,Mesh,Character_Cop_01,11690,805944
+A3,Mesh,SM_Wep_Sniper_Plasma_02,11704,93630
+A3,Mesh,SM_Wep_Sniper_Plasma_Trigger_01,11712,7336
+A3,Mesh,Character_Junky_Female_01,11820,1351276
+A3,Mesh,Character_Muscle_Male_01,11858,1017296
+A3,Mesh,Character_Robot_01,11886,1544348
+A3,Mesh,Character_Cyber_Female_01,11890,1050028
+A3,Mesh,Character_Alien_Male_02,11896,1030960
+A3,Mesh,Character_Junky_Male_01,11938,1138416
+A3,Mesh,Character_Hacker_Female_01,11942,1014012
+A3,Mesh,Character_Rich_Male_01,11972,746692
+A3,Mesh,SM_Wep_BigOrk_01,12338,88644
+A3,Mesh,Character_MechanicalGolem_01,12368,1885060
+A3,AudioClip,FeelBarbariansAttack4,7910,80495
+A3,AudioClip,FeelBarbariansAttack1,7912,81992
+A3,AudioClip,FootstepGravel1,7914,76011
+A3,AudioClip,CombatPunch1,7916,26116
+A3,AudioClip,FeelStrikeBgMusic,7918,24963844
+A3,AudioClip,FeelBarbarianHit,7920,54480
+A3,AudioClip,FeelBarbariansAttack3,7922,76896
+A3,AudioClip,FeelBarbariansAttack2,7924,118008
+A3,AudioClip,FeelDuckWoosh,7926,48432
+A3,AudioClip,FootstepGravel3,7928,33876
+A3,AudioClip,FootstepGravel2,7930,37642
+A3,AudioClip,CombatPunch2,7932,35822
+A3,AudioClip,FeelBarbariansAttack5,7934,37056
+A3,AudioClip,FootstepGravel3,11136,36080
+A3,AudioClip,ImpactMetal1,11242,218572
+A3,AudioClip,FootstepGravel2,11276,37638
+A3,AudioClip,BulletMetal1,11300,55690
+A3,AudioClip,FeelBarbariansAttack4,11316,45956
+A3,AudioClip,FootstepGravel1,11358,44064
+A3,AudioClip,ScifiGunshot1,11570,38480
+A3,AudioClip,FootstepGravel3,11604,33872
+A3,AudioClip,CombatPunch2,11624,35818
+A3,AudioClip,FootstepGravel2,11794,37638
+A3,AudioClip,BulletMetal1,11840,55502
+A3,AudioClip,FootstepGravel1,11912,44064
+A3,AudioClip,FeelBarbariansAttack3,12034,79100
+A3,AudioClip,FeelBarbariansAttack1,12084,81988
+A3,AudioClip,FeelBarbariansAttack2,12152,118004
+A3,AudioClip,FootstepGravel3,12154,33872
+A3,AudioClip,ImpactMetal1,12260,218384
+A3,AudioClip,FeelBarbarianHit,12262,54476
+A3,AudioClip,FootstepGravel2,12302,37638
+A3,AudioClip,FootstepGravel1,12386,44064
+A3,Shader,Sprites/Default,38,42252
+A3,Shader,UI/Default,40,46054
+A3,Shader,Hidden/BlitCopy,48,25757
+A3,Shader,Hidden/Internal-GUITexture,64,43838
+A3,Shader,Sprites/Mask,80,39851
+A3,Shader,Hidden/InternalErrorShader,108,101436
+A3,Shader,Hidden/Internal-Loading,114,35258
+A3,Shader,GUI/Text Shader,132,37178
+A3,Shader,Skybox/Procedural,286,52662
+A3,Shader,Hidden/Universal Render Pipeline/ObjectMotionVectors,288,26755
+A3,Shader,Hidden/Universal Render Pipeline/LutBuilderLdr,290,34333
+A3,Shader,Hidden/Core/FallbackError,292,25637
+A3,Shader,Hidden/Universal Render Pipeline/CameraMotionBlur,294,70090
+A3,Shader,Hidden/Universal Render Pipeline/Blit,296,26734
+A3,Shader,Universal Render Pipeline/Unlit,298,77544
+A3,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass,300,99286
+A3,Shader,Hidden/Universal Render Pipeline/TemporalAA,302,225985
+A3,Shader,Hidden/Universal Render Pipeline/Scaling Setup,304,33533
+A3,Shader,Universal Render Pipeline/Lit,306,276565
+A3,Shader,Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling,308,34769
+A3,Shader,Hidden/Universal Render Pipeline/StencilDeferred,310,15880
+A3,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit,312,135995
+A3,Shader,Hidden/Universal Render Pipeline/GaussianDepthOfField,314,111784
+A3,Shader,Hidden/Universal Render Pipeline/Debug/DebugReplacement,316,26387
+A3,Shader,Hidden/Universal/BlitHDROverlay,318,6203
+A3,Shader,Hidden/Universal Render Pipeline/LutBuilderHdr,320,62408
+A3,Shader,Hidden/Universal Render Pipeline/Sampling,322,25242
+A3,Shader,Hidden/Universal Render Pipeline/LensFlareDataDriven,324,258290
+A3,Shader,Hidden/Universal/CoreBlit,326,610485
+A3,Shader,Hidden/Universal Render Pipeline/FallbackError,328,25700
+A3,Shader,Hidden/Universal/CoreBlitColorAndDepth,330,50698
+A3,Shader,Hidden/Universal Render Pipeline/CameraMotionVectors,332,25243
+A3,Shader,RobotArena/BladeTrail,334,25161
+A3,Shader,Hidden/Universal Render Pipeline/UberPost,336,6375289
+A3,Shader,Hidden/Universal Render Pipeline/Bloom,338,125746
+A3,Shader,Hidden/Universal Render Pipeline/BokehDepthOfField,340,198456
+A3,Shader,Hidden/Universal Render Pipeline/FinalPost,342,426727
+A3,Shader,Hidden/Universal Render Pipeline/CopyDepth,344,53961
+A3,Shader,Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing,346,110726
+A3,Shader,Hidden/Universal Render Pipeline/Stop NaN,348,24749
+A3,Shader,Hidden/Universal/HDRDebugView,350,57516
+A3,Shader,Hidden/Universal Render Pipeline/MaterialError,352,24190
+A3,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass,354,116922
+A3,Shader,Hidden/Shader Graph/FallbackError,356,24583
+A3,Shader,Hidden/Universal Render Pipeline/PaniniProjection,358,29979
+A3,Shader,Hidden/Universal Render Pipeline/FallbackLoading,360,24310
+A3,Shader,Shader Graphs/SG_RobotDissolve,7864,189075
+A3,Shader,Shader Graphs/SG_RobotDissolve,11272,188983
+A3,Shader,Hidden/Shader Graph/FallbackError,11286,24569
+A3,Shader,Hidden/Core/FallbackError,11476,24885
+A3,Shader,Universal Render Pipeline/Unlit,11694,77544
+A3,Shader,Hidden/Universal Render Pipeline/FallbackError,11772,24900
+A3,Shader,Shader Graphs/SG_RobotDissolve,11788,188983
+A3,Shader,Hidden/Shader Graph/FallbackError,11824,24569
+A3,Shader,Standard,12002,535892
+A3,Shader,Legacy Shaders/VertexLit,12004,91653
+A3,Shader,Shader Graphs/SG_RobotDissolve,12296,282196
+A3,Shader,Hidden/Shader Graph/FallbackError,12322,24569
+A3,Shader,RobotArena/BladeTrail,12402,25161
+A3,Font,Microsoft YaHei UI,-124,10684
+A3,Font,Microsoft YaHei UI,-118,992
+A3,Font,LegacyRuntime,134,2460
+A3,Font,Lato-Black,11146,616016
+A3,Font,Lato-Black,11612,616016
+A3,Font,Lato-Black,12160,616016
+B1,Texture2D,Microsoft YaHei UI,-126,262720
+B1,Texture2D,Microsoft YaHei UI,-120,131648
+B1,Texture2D,UnityNHxRoughness,-56,66112
+B1,Texture2D,UnityDitherMask2D,-52,1088
+B1,Texture2D,UnityDitherMask,-50,608
+B1,Texture2D,UnityDefault2D,-40,2624
+B1,Texture2D,UnityAttenuation,-36,4672
+B1,Texture2D,UnityHalo,-34,8768
+B1,Texture2D,UnityGrayscaleRamp,-32,4672
+B1,Texture2D,UnityLinearGrey,-30,704
+B1,Texture2D,UnityGrey,-28,704
+B1,Texture2D,UnityRed,-26,744
+B1,Texture2D,UnityRandomRotation,-24,2624
+B1,Texture2D,UnityBlack,-22,704
+B1,Texture2D,UnityWhite,-20,704
+B1,Texture2D,UnityNormalMap,-18,704
+B1,Texture2D,Invalidated,6,2559
+B1,Texture2D,Soft,128,22325
+B1,Texture2D,Font Texture,136,66016
+B1,Texture2D,Splash Screen Unity Logo,7532,2796751
+B1,Texture2D,LDR_LLL1_9,7534,767
+B1,Texture2D,Medium01,7536,262655
+B1,Texture2D,LDR_LLL1_23,7538,767
+B1,Texture2D,LDR_LLL1_2,7540,767
+B1,Texture2D,LDR_LLL1_17,7542,767
+B1,Texture2D,LDR_LLL1_31,7544,767
+B1,Texture2D,LDR_LLL1_25,7546,767
+B1,Texture2D,LDR_LLL1_4,7548,767
+B1,Texture2D,LDR_LLL1_6,7550,767
+B1,Texture2D,LDR_LLL1_14,7552,767
+B1,Texture2D,LDR_LLL1_15,7554,767
+B1,Texture2D,Medium05,7556,262655
+B1,Texture2D,SearchTex,7558,1535
+B1,Texture2D,Large02,7560,262655
+B1,Texture2D,Thin01,7562,262655
+B1,Texture2D,LDR_LLL1_3,7564,767
+B1,Texture2D,LDR_LLL1_0,7566,767
+B1,Texture2D,LDR_LLL1_30,7568,767
+B1,Texture2D,LDR_LLL1_10,7570,767
+B1,Texture2D,Medium03,7572,262655
+B1,Texture2D,LDR_LLL1_16,7574,767
+B1,Texture2D,LDR_LLL1_24,7576,767
+B1,Texture2D,Medium06,7578,262655
+B1,Texture2D,Medium04,7580,262655
+B1,Texture2D,LDR_LLL1_12,7582,767
+B1,Texture2D,LDR_LLL1_7,7584,767
+B1,Texture2D,LDR_LLL1_27,7586,767
+B1,Texture2D,LDR_LLL1_20,7588,767
+B1,Texture2D,LDR_LLL1_26,7590,767
+B1,Texture2D,AreaTex,7592,358911
+B1,Texture2D,LDR_LLL1_18,7594,767
+B1,Texture2D,LDR_LLL1_19,7596,767
+B1,Texture2D,LDR_LLL1_1,7598,767
+B1,Texture2D,LDR_LLL1_13,7600,767
+B1,Texture2D,LDR_LLL1_21,7602,767
+B1,Texture2D,Thin02,7604,262655
+B1,Texture2D,LDR_LLL1_0,7606,4607
+B1,Texture2D,LDR_LLL1_5,7608,767
+B1,Texture2D,LDR_LLL1_8,7610,767
+B1,Texture2D,Medium02,7612,262655
+B1,Texture2D,LDR_LLL1_22,7614,767
+B1,Texture2D,BayerMatrix,7616,527
+B1,Texture2D,LDR_LLL1_29,7618,767
+B1,Texture2D,LDR_LLL1_11,7620,767
+B1,Texture2D,Large01,7622,262655
+B1,Texture2D,LDR_LLL1_28,7624,767
+B1,Texture2D,FantasyRivals_Texture_01_A,7836,2796722
+B1,Texture2D,PolygonScifi_01_A,7838,2796722
+B1,Texture2D,FantasyRivals_Texture_01_A,11370,2796784
+B1,Texture2D,Font Texture,11376,66016
+B1,Texture2D,PolygonScifi_01_A,11380,2796784
+B1,Material,Microsoft YaHei UI,-128,912
+B1,Material,Microsoft YaHei UI,-122,912
+B1,Material,Hidden/BlitCopy,-112,2152
+B1,Material,Default UI Material,-110,2376
+B1,Material,SplashScreen-Foreground,-84,2592
+B1,Material,SplashScreen-Background,-82,2096
+B1,Material,Sprites/Mask,-68,2512
+B1,Material,,-60,1832
+B1,Material,Sprites-Default,98,2928
+B1,Material,Font Material,130,2256
+B1,Material,Default-Skybox,7632,2496
+B1,Material,M_BladeTrail,7778,1832
+B1,Material,M_Player,7780,8896
+B1,Material,M_Rival,7782,4928
+B1,Material,amber,7784,8992
+B1,Material,beam,7786,3696
+B1,Material,carbon,7788,8992
+B1,Material,coal,7790,3696
+B1,Material,cool,7792,8992
+B1,Material,deck,7794,8992
+B1,Material,edge,7796,8992
+B1,Material,ember,7798,8992
+B1,Material,fire,7800,3696
+B1,Material,glow,7802,3696
+B1,Material,honey,7804,8992
+B1,Material,ink,7806,3696
+B1,Material,inlay,7808,8992
+B1,Material,iron,7810,8992
+B1,Material,laser,7812,3696
+B1,Material,lip,7814,8992
+B1,Material,orange,7816,8992
+B1,Material,rail,7818,8992
+B1,Material,rust,7820,8992
+B1,Material,seam,7822,8992
+B1,Material,shadow,7824,8992
+B1,Material,sheet,7826,8992
+B1,Material,teal,7828,8992
+B1,Material,void,7830,8992
+B1,Material,white,7832,8992
+B1,Material,worn,7834,8992
+B1,Material,M_Rival,11038,4928
+B1,Material,Font Material,11372,2256
+B1,Material,M_SniperAim,11860,3696
+B1,Material,M_SniperDissolve,12130,4928
+B1,Material,Default-Material,12176,6288
+B1,Material,M_SniperProjectile,12254,3696
+B1,Material,M_BladeTrail,12636,1832
+B1,Mesh,,-2380,1360
+B1,Mesh,,-2378,1360
+B1,Mesh,Blade Trail (Runtime),-130,1128
+B1,Mesh,Shared UI Mesh,-108,1588
+B1,Mesh,Sphere,142,68040
+B1,Mesh,Crusher,7840,153648
+B1,Mesh,Deck,7842,1015224
+B1,Mesh,FanPod,7844,212304
+B1,Mesh,LandingMark,7846,197472
+B1,Mesh,Manifold,7848,147440
+B1,Mesh,RamCover,7850,85688
+B1,Mesh,Roller,7852,182240
+B1,Mesh,SideGuard,7854,45896
+B1,Mesh,Substructure,7856,1554304
+B1,Mesh,Wayfinding,7858,133880
+B1,Mesh,SM_Wep_BarbarianGiant_01,7860,73638
+B1,Mesh,Character_Muscle_Male_01,7862,1017296
+B1,Mesh,Character_Robot_01,11050,1544348
+B1,Mesh,Character_Alien_Male_01,11414,869304
+B1,Mesh,Character_Rich_Female_01,11424,721460
+B1,Mesh,Character_Cyber_Male_01,11482,981980
+B1,Mesh,Character_Monk_Male_01,11504,664504
+B1,Mesh,Character_Android_Female_01,11528,896216
+B1,Mesh,Character_Augmented_Male_01,11542,1452632
+B1,Mesh,Character_CyborgNinja_01,11560,709128
+B1,Mesh,Character_Hologram_Female_01,11576,714580
+B1,Mesh,Character_CyberPunk_Male_01,11584,1079056
+B1,Mesh,Character_Garbage_Male_01,11588,955456
+B1,Mesh,Character_Medical_Male_01,11592,1080352
+B1,Mesh,Character_Cop_01,11606,805944
+B1,Mesh,Character_Junky_Female_01,11680,1351276
+B1,Mesh,Character_Muscle_Male_01,11704,1017296
+B1,Mesh,Character_Cyber_Female_01,11724,1050028
+B1,Mesh,Character_Alien_Male_02,11728,1030960
+B1,Mesh,Character_Junky_Male_01,11750,1138416
+B1,Mesh,Character_Hacker_Female_01,11754,1014012
+B1,Mesh,Character_Rich_Male_01,11760,746692
+B1,Mesh,SM_Wep_Sniper_Plasma_02,12022,93630
+B1,Mesh,SM_Wep_Sniper_Plasma_Trigger_01,12030,7336
+B1,Mesh,SM_Wep_BigOrk_01,12546,88644
+B1,Mesh,Character_MechanicalGolem_01,12574,1885060
+B1,AudioClip,FeelBarbariansAttack4,7910,78319
+B1,AudioClip,FeelBarbariansAttack1,7912,81992
+B1,AudioClip,FootstepGravel1,7914,76011
+B1,AudioClip,CombatPunch1,7916,26116
+B1,AudioClip,FeelStrikeBgMusic,7918,24963844
+B1,AudioClip,FeelBarbarianHit,7920,54480
+B1,AudioClip,FeelBarbariansAttack3,7922,76896
+B1,AudioClip,FeelBarbariansAttack2,7924,118008
+B1,AudioClip,FeelDuckWoosh,7926,48432
+B1,AudioClip,FootstepGravel3,7928,33876
+B1,AudioClip,FootstepGravel2,7930,37642
+B1,AudioClip,CombatPunch2,7932,35822
+B1,AudioClip,FeelBarbariansAttack5,7934,37056
+B1,AudioClip,FootstepGravel3,11032,36080
+B1,AudioClip,ImpactMetal1,11040,218572
+B1,AudioClip,FootstepGravel2,11042,37638
+B1,AudioClip,BulletMetal1,11048,55690
+B1,AudioClip,FootstepGravel1,11052,44064
+B1,AudioClip,FeelBarbariansAttack4,11282,48164
+B1,AudioClip,ScifiGunshot1,11922,38480
+B1,AudioClip,CombatPunch2,11960,35818
+B1,AudioClip,FeelBarbariansAttack3,12294,79100
+B1,AudioClip,FeelBarbariansAttack1,12338,81988
+B1,AudioClip,FeelBarbariansAttack2,12400,118004
+B1,AudioClip,FeelBarbarianHit,12492,54476
+B1,Shader,Sprites/Default,38,42252
+B1,Shader,UI/Default,40,46054
+B1,Shader,Hidden/BlitCopy,48,25757
+B1,Shader,Hidden/Internal-GUITexture,64,43838
+B1,Shader,Sprites/Mask,80,39851
+B1,Shader,Hidden/InternalErrorShader,108,101436
+B1,Shader,Hidden/Internal-Loading,114,35258
+B1,Shader,GUI/Text Shader,132,37178
+B1,Shader,Skybox/Procedural,286,52662
+B1,Shader,Hidden/Universal Render Pipeline/ObjectMotionVectors,288,26755
+B1,Shader,Hidden/Universal Render Pipeline/LutBuilderLdr,290,34333
+B1,Shader,Hidden/Core/FallbackError,292,25637
+B1,Shader,Hidden/Universal Render Pipeline/CameraMotionBlur,294,70090
+B1,Shader,Hidden/Universal Render Pipeline/Blit,296,26734
+B1,Shader,Universal Render Pipeline/Unlit,298,77544
+B1,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass,300,99286
+B1,Shader,Hidden/Universal Render Pipeline/TemporalAA,302,225985
+B1,Shader,Hidden/Universal Render Pipeline/Scaling Setup,304,33533
+B1,Shader,Universal Render Pipeline/Lit,306,276565
+B1,Shader,Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling,308,34769
+B1,Shader,Hidden/Universal Render Pipeline/StencilDeferred,310,15880
+B1,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit,312,135995
+B1,Shader,Hidden/Universal Render Pipeline/GaussianDepthOfField,314,111784
+B1,Shader,Hidden/Universal Render Pipeline/Debug/DebugReplacement,316,26387
+B1,Shader,Hidden/Universal/BlitHDROverlay,318,6203
+B1,Shader,Hidden/Universal Render Pipeline/LutBuilderHdr,320,62408
+B1,Shader,Hidden/Universal Render Pipeline/Sampling,322,25242
+B1,Shader,Hidden/Universal Render Pipeline/LensFlareDataDriven,324,258290
+B1,Shader,Hidden/Universal/CoreBlit,326,610485
+B1,Shader,Hidden/Universal Render Pipeline/FallbackError,328,25700
+B1,Shader,Hidden/Universal/CoreBlitColorAndDepth,330,50698
+B1,Shader,Hidden/Universal Render Pipeline/CameraMotionVectors,332,25243
+B1,Shader,RobotArena/BladeTrail,334,25161
+B1,Shader,Hidden/Universal Render Pipeline/UberPost,336,6375289
+B1,Shader,Hidden/Universal Render Pipeline/Bloom,338,125746
+B1,Shader,Hidden/Universal Render Pipeline/BokehDepthOfField,340,198456
+B1,Shader,Hidden/Universal Render Pipeline/FinalPost,342,426727
+B1,Shader,Hidden/Universal Render Pipeline/CopyDepth,344,53961
+B1,Shader,Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing,346,110726
+B1,Shader,Hidden/Universal Render Pipeline/Stop NaN,348,24749
+B1,Shader,Hidden/Universal/HDRDebugView,350,57516
+B1,Shader,Hidden/Universal Render Pipeline/MaterialError,352,24190
+B1,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass,354,116922
+B1,Shader,Hidden/Shader Graph/FallbackError,356,24583
+B1,Shader,Hidden/Universal Render Pipeline/PaniniProjection,358,29979
+B1,Shader,Hidden/Universal Render Pipeline/FallbackLoading,360,24310
+B1,Shader,Shader Graphs/SG_RobotDissolve,7864,189075
+B1,Shader,Shader Graphs/SG_RobotDissolve,11382,188983
+B1,Shader,Hidden/Shader Graph/FallbackError,11384,24569
+B1,Shader,Hidden/Core/FallbackError,11444,24885
+B1,Shader,Hidden/Universal Render Pipeline/FallbackError,11652,24900
+B1,Shader,Universal Render Pipeline/Unlit,12012,77544
+B1,Shader,Standard,12266,535892
+B1,Shader,Legacy Shaders/VertexLit,12268,91653
+B1,Shader,RobotArena/BladeTrail,12604,25161
+B1,Font,Microsoft YaHei UI,-124,12704
+B1,Font,Microsoft YaHei UI,-118,992
+B1,Font,LegacyRuntime,134,2460
+B1,Font,Lato-Black,11374,685299
+B2,Texture2D,Microsoft YaHei UI,-126,262720
+B2,Texture2D,Microsoft YaHei UI,-120,131648
+B2,Texture2D,UnityNHxRoughness,-56,66112
+B2,Texture2D,UnityDitherMask2D,-52,1088
+B2,Texture2D,UnityDitherMask,-50,608
+B2,Texture2D,UnityDefault2D,-40,2624
+B2,Texture2D,UnityAttenuation,-36,4672
+B2,Texture2D,UnityHalo,-34,8768
+B2,Texture2D,UnityGrayscaleRamp,-32,4672
+B2,Texture2D,UnityLinearGrey,-30,704
+B2,Texture2D,UnityGrey,-28,704
+B2,Texture2D,UnityRed,-26,744
+B2,Texture2D,UnityRandomRotation,-24,2624
+B2,Texture2D,UnityBlack,-22,704
+B2,Texture2D,UnityWhite,-20,704
+B2,Texture2D,UnityNormalMap,-18,704
+B2,Texture2D,Invalidated,6,2559
+B2,Texture2D,Soft,128,22325
+B2,Texture2D,Font Texture,136,66016
+B2,Texture2D,Splash Screen Unity Logo,7532,2796751
+B2,Texture2D,LDR_LLL1_9,7534,767
+B2,Texture2D,Medium01,7536,262655
+B2,Texture2D,LDR_LLL1_23,7538,767
+B2,Texture2D,LDR_LLL1_2,7540,767
+B2,Texture2D,LDR_LLL1_17,7542,767
+B2,Texture2D,LDR_LLL1_31,7544,767
+B2,Texture2D,LDR_LLL1_25,7546,767
+B2,Texture2D,LDR_LLL1_4,7548,767
+B2,Texture2D,LDR_LLL1_6,7550,767
+B2,Texture2D,LDR_LLL1_14,7552,767
+B2,Texture2D,LDR_LLL1_15,7554,767
+B2,Texture2D,Medium05,7556,262655
+B2,Texture2D,SearchTex,7558,1535
+B2,Texture2D,Large02,7560,262655
+B2,Texture2D,Thin01,7562,262655
+B2,Texture2D,LDR_LLL1_3,7564,767
+B2,Texture2D,LDR_LLL1_0,7566,767
+B2,Texture2D,LDR_LLL1_30,7568,767
+B2,Texture2D,LDR_LLL1_10,7570,767
+B2,Texture2D,Medium03,7572,262655
+B2,Texture2D,LDR_LLL1_16,7574,767
+B2,Texture2D,LDR_LLL1_24,7576,767
+B2,Texture2D,Medium06,7578,262655
+B2,Texture2D,Medium04,7580,262655
+B2,Texture2D,LDR_LLL1_12,7582,767
+B2,Texture2D,LDR_LLL1_7,7584,767
+B2,Texture2D,LDR_LLL1_27,7586,767
+B2,Texture2D,LDR_LLL1_20,7588,767
+B2,Texture2D,LDR_LLL1_26,7590,767
+B2,Texture2D,AreaTex,7592,358911
+B2,Texture2D,LDR_LLL1_18,7594,767
+B2,Texture2D,LDR_LLL1_19,7596,767
+B2,Texture2D,LDR_LLL1_1,7598,767
+B2,Texture2D,LDR_LLL1_13,7600,767
+B2,Texture2D,LDR_LLL1_21,7602,767
+B2,Texture2D,Thin02,7604,262655
+B2,Texture2D,LDR_LLL1_0,7606,4607
+B2,Texture2D,LDR_LLL1_5,7608,767
+B2,Texture2D,LDR_LLL1_8,7610,767
+B2,Texture2D,Medium02,7612,262655
+B2,Texture2D,LDR_LLL1_22,7614,767
+B2,Texture2D,BayerMatrix,7616,527
+B2,Texture2D,LDR_LLL1_29,7618,767
+B2,Texture2D,LDR_LLL1_11,7620,767
+B2,Texture2D,Large01,7622,262655
+B2,Texture2D,LDR_LLL1_28,7624,767
+B2,Texture2D,FantasyRivals_Texture_01_A,7836,2796722
+B2,Texture2D,PolygonScifi_01_A,7838,2796722
+B2,Texture2D,FantasyRivals_Texture_01_A,11370,2796784
+B2,Texture2D,Font Texture,11376,66016
+B2,Texture2D,PolygonScifi_01_A,11380,2796784
+B2,Material,Microsoft YaHei UI,-128,912
+B2,Material,Microsoft YaHei UI,-122,912
+B2,Material,Hidden/BlitCopy,-112,2152
+B2,Material,Default UI Material,-110,2376
+B2,Material,SplashScreen-Foreground,-84,2592
+B2,Material,SplashScreen-Background,-82,2096
+B2,Material,Sprites/Mask,-68,2512
+B2,Material,,-60,1832
+B2,Material,Sprites-Default,98,2928
+B2,Material,Font Material,130,2256
+B2,Material,Default-Skybox,7632,2496
+B2,Material,M_BladeTrail,7778,1832
+B2,Material,M_Player,7780,8896
+B2,Material,M_Rival,7782,4928
+B2,Material,amber,7784,8992
+B2,Material,beam,7786,3696
+B2,Material,carbon,7788,8992
+B2,Material,coal,7790,3696
+B2,Material,cool,7792,8992
+B2,Material,deck,7794,8992
+B2,Material,edge,7796,8992
+B2,Material,ember,7798,8992
+B2,Material,fire,7800,3696
+B2,Material,glow,7802,3696
+B2,Material,honey,7804,8992
+B2,Material,ink,7806,3696
+B2,Material,inlay,7808,8992
+B2,Material,iron,7810,8992
+B2,Material,laser,7812,3696
+B2,Material,lip,7814,8992
+B2,Material,orange,7816,8992
+B2,Material,rail,7818,8992
+B2,Material,rust,7820,8992
+B2,Material,seam,7822,8992
+B2,Material,shadow,7824,8992
+B2,Material,sheet,7826,8992
+B2,Material,teal,7828,8992
+B2,Material,void,7830,8992
+B2,Material,white,7832,8992
+B2,Material,worn,7834,8992
+B2,Material,M_Rival,11038,4928
+B2,Material,Font Material,11372,2256
+B2,Material,M_SniperAim,11860,3696
+B2,Material,M_SniperDissolve,12130,4928
+B2,Material,Default-Material,12176,6288
+B2,Material,M_SniperProjectile,12254,3696
+B2,Material,M_BladeTrail,12636,1832
+B2,Mesh,,-2380,1360
+B2,Mesh,,-2378,1360
+B2,Mesh,Blade Trail (Runtime),-130,1128
+B2,Mesh,Shared UI Mesh,-108,1588
+B2,Mesh,Sphere,142,68040
+B2,Mesh,Crusher,7840,153648
+B2,Mesh,Deck,7842,1015224
+B2,Mesh,FanPod,7844,212304
+B2,Mesh,LandingMark,7846,197472
+B2,Mesh,Manifold,7848,147440
+B2,Mesh,RamCover,7850,85688
+B2,Mesh,Roller,7852,182240
+B2,Mesh,SideGuard,7854,45896
+B2,Mesh,Substructure,7856,1554304
+B2,Mesh,Wayfinding,7858,133880
+B2,Mesh,SM_Wep_BarbarianGiant_01,7860,73638
+B2,Mesh,Character_Muscle_Male_01,7862,1017296
+B2,Mesh,Character_Robot_01,11050,1544348
+B2,Mesh,Character_Alien_Male_01,11414,869304
+B2,Mesh,Character_Rich_Female_01,11424,721460
+B2,Mesh,Character_Cyber_Male_01,11482,981980
+B2,Mesh,Character_Monk_Male_01,11504,664504
+B2,Mesh,Character_Android_Female_01,11528,896216
+B2,Mesh,Character_Augmented_Male_01,11542,1452632
+B2,Mesh,Character_CyborgNinja_01,11560,709128
+B2,Mesh,Character_Hologram_Female_01,11576,714580
+B2,Mesh,Character_CyberPunk_Male_01,11584,1079056
+B2,Mesh,Character_Garbage_Male_01,11588,955456
+B2,Mesh,Character_Medical_Male_01,11592,1080352
+B2,Mesh,Character_Cop_01,11606,869464
+B2,Mesh,Character_Junky_Female_01,11680,1351276
+B2,Mesh,Character_Muscle_Male_01,11704,1017296
+B2,Mesh,Character_Cyber_Female_01,11724,1050028
+B2,Mesh,Character_Alien_Male_02,11728,1030960
+B2,Mesh,Character_Junky_Male_01,11750,1138416
+B2,Mesh,Character_Hacker_Female_01,11754,1014012
+B2,Mesh,Character_Rich_Male_01,11760,746692
+B2,Mesh,SM_Wep_Sniper_Plasma_02,12022,93630
+B2,Mesh,SM_Wep_Sniper_Plasma_Trigger_01,12030,7336
+B2,Mesh,SM_Wep_BigOrk_01,12546,88644
+B2,Mesh,Character_MechanicalGolem_01,12574,1885060
+B2,AudioClip,FeelBarbariansAttack4,7910,78319
+B2,AudioClip,FeelBarbariansAttack1,7912,81992
+B2,AudioClip,FootstepGravel1,7914,76011
+B2,AudioClip,CombatPunch1,7916,26116
+B2,AudioClip,FeelStrikeBgMusic,7918,24963844
+B2,AudioClip,FeelBarbarianHit,7920,54480
+B2,AudioClip,FeelBarbariansAttack3,7922,76896
+B2,AudioClip,FeelBarbariansAttack2,7924,118008
+B2,AudioClip,FeelDuckWoosh,7926,48432
+B2,AudioClip,FootstepGravel3,7928,33876
+B2,AudioClip,FootstepGravel2,7930,37642
+B2,AudioClip,CombatPunch2,7932,35822
+B2,AudioClip,FeelBarbariansAttack5,7934,37056
+B2,AudioClip,FootstepGravel3,11032,36080
+B2,AudioClip,ImpactMetal1,11040,218572
+B2,AudioClip,FootstepGravel2,11042,37638
+B2,AudioClip,BulletMetal1,11048,55690
+B2,AudioClip,FootstepGravel1,11052,44064
+B2,AudioClip,FeelBarbariansAttack4,11282,48164
+B2,AudioClip,ScifiGunshot1,11922,38480
+B2,AudioClip,CombatPunch2,11960,35818
+B2,AudioClip,FeelBarbariansAttack3,12294,79100
+B2,AudioClip,FeelBarbariansAttack1,12338,81988
+B2,AudioClip,FeelBarbariansAttack2,12400,118004
+B2,AudioClip,FeelBarbarianHit,12492,54476
+B2,Shader,Sprites/Default,38,42252
+B2,Shader,UI/Default,40,46054
+B2,Shader,Hidden/BlitCopy,48,25757
+B2,Shader,Hidden/Internal-GUITexture,64,43838
+B2,Shader,Sprites/Mask,80,39851
+B2,Shader,Hidden/InternalErrorShader,108,101436
+B2,Shader,Hidden/Internal-Loading,114,35258
+B2,Shader,GUI/Text Shader,132,37178
+B2,Shader,Skybox/Procedural,286,52662
+B2,Shader,Hidden/Universal Render Pipeline/ObjectMotionVectors,288,26755
+B2,Shader,Hidden/Universal Render Pipeline/LutBuilderLdr,290,34333
+B2,Shader,Hidden/Core/FallbackError,292,25637
+B2,Shader,Hidden/Universal Render Pipeline/CameraMotionBlur,294,70090
+B2,Shader,Hidden/Universal Render Pipeline/Blit,296,26734
+B2,Shader,Universal Render Pipeline/Unlit,298,77544
+B2,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass,300,99286
+B2,Shader,Hidden/Universal Render Pipeline/TemporalAA,302,225985
+B2,Shader,Hidden/Universal Render Pipeline/Scaling Setup,304,33533
+B2,Shader,Universal Render Pipeline/Lit,306,276565
+B2,Shader,Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling,308,34769
+B2,Shader,Hidden/Universal Render Pipeline/StencilDeferred,310,15880
+B2,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit,312,135995
+B2,Shader,Hidden/Universal Render Pipeline/GaussianDepthOfField,314,111784
+B2,Shader,Hidden/Universal Render Pipeline/Debug/DebugReplacement,316,26387
+B2,Shader,Hidden/Universal/BlitHDROverlay,318,6203
+B2,Shader,Hidden/Universal Render Pipeline/LutBuilderHdr,320,62408
+B2,Shader,Hidden/Universal Render Pipeline/Sampling,322,25242
+B2,Shader,Hidden/Universal Render Pipeline/LensFlareDataDriven,324,258290
+B2,Shader,Hidden/Universal/CoreBlit,326,610485
+B2,Shader,Hidden/Universal Render Pipeline/FallbackError,328,25700
+B2,Shader,Hidden/Universal/CoreBlitColorAndDepth,330,50698
+B2,Shader,Hidden/Universal Render Pipeline/CameraMotionVectors,332,25243
+B2,Shader,RobotArena/BladeTrail,334,25161
+B2,Shader,Hidden/Universal Render Pipeline/UberPost,336,6375289
+B2,Shader,Hidden/Universal Render Pipeline/Bloom,338,125746
+B2,Shader,Hidden/Universal Render Pipeline/BokehDepthOfField,340,198456
+B2,Shader,Hidden/Universal Render Pipeline/FinalPost,342,426727
+B2,Shader,Hidden/Universal Render Pipeline/CopyDepth,344,53961
+B2,Shader,Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing,346,110726
+B2,Shader,Hidden/Universal Render Pipeline/Stop NaN,348,24749
+B2,Shader,Hidden/Universal/HDRDebugView,350,57516
+B2,Shader,Hidden/Universal Render Pipeline/MaterialError,352,24190
+B2,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass,354,116922
+B2,Shader,Hidden/Shader Graph/FallbackError,356,24583
+B2,Shader,Hidden/Universal Render Pipeline/PaniniProjection,358,29979
+B2,Shader,Hidden/Universal Render Pipeline/FallbackLoading,360,24310
+B2,Shader,Shader Graphs/SG_RobotDissolve,7864,189075
+B2,Shader,Shader Graphs/SG_RobotDissolve,11382,188983
+B2,Shader,Hidden/Shader Graph/FallbackError,11384,24569
+B2,Shader,Hidden/Core/FallbackError,11444,24885
+B2,Shader,Hidden/Universal Render Pipeline/FallbackError,11652,24900
+B2,Shader,Universal Render Pipeline/Unlit,12012,77544
+B2,Shader,Standard,12266,535892
+B2,Shader,Legacy Shaders/VertexLit,12268,91653
+B2,Shader,RobotArena/BladeTrail,12604,25161
+B2,Font,Microsoft YaHei UI,-124,10724
+B2,Font,Microsoft YaHei UI,-118,992
+B2,Font,LegacyRuntime,134,2460
+B2,Font,Lato-Black,11374,616016
+B3,Texture2D,Microsoft YaHei UI,-126,262720
+B3,Texture2D,Microsoft YaHei UI,-120,131648
+B3,Texture2D,UnityNHxRoughness,-56,66112
+B3,Texture2D,UnityDitherMask2D,-52,1088
+B3,Texture2D,UnityDitherMask,-50,608
+B3,Texture2D,UnityDefault2D,-40,2624
+B3,Texture2D,UnityAttenuation,-36,4672
+B3,Texture2D,UnityHalo,-34,8768
+B3,Texture2D,UnityGrayscaleRamp,-32,4672
+B3,Texture2D,UnityLinearGrey,-30,704
+B3,Texture2D,UnityGrey,-28,704
+B3,Texture2D,UnityRed,-26,744
+B3,Texture2D,UnityRandomRotation,-24,2624
+B3,Texture2D,UnityBlack,-22,704
+B3,Texture2D,UnityWhite,-20,704
+B3,Texture2D,UnityNormalMap,-18,704
+B3,Texture2D,Invalidated,6,2559
+B3,Texture2D,Soft,128,22325
+B3,Texture2D,Font Texture,136,66016
+B3,Texture2D,Splash Screen Unity Logo,7532,2796751
+B3,Texture2D,LDR_LLL1_9,7534,767
+B3,Texture2D,Medium01,7536,262655
+B3,Texture2D,LDR_LLL1_23,7538,767
+B3,Texture2D,LDR_LLL1_2,7540,767
+B3,Texture2D,LDR_LLL1_17,7542,767
+B3,Texture2D,LDR_LLL1_31,7544,767
+B3,Texture2D,LDR_LLL1_25,7546,767
+B3,Texture2D,LDR_LLL1_4,7548,767
+B3,Texture2D,LDR_LLL1_6,7550,767
+B3,Texture2D,LDR_LLL1_14,7552,767
+B3,Texture2D,LDR_LLL1_15,7554,767
+B3,Texture2D,Medium05,7556,262655
+B3,Texture2D,SearchTex,7558,1535
+B3,Texture2D,Large02,7560,262655
+B3,Texture2D,Thin01,7562,262655
+B3,Texture2D,LDR_LLL1_3,7564,767
+B3,Texture2D,LDR_LLL1_0,7566,767
+B3,Texture2D,LDR_LLL1_30,7568,767
+B3,Texture2D,LDR_LLL1_10,7570,767
+B3,Texture2D,Medium03,7572,262655
+B3,Texture2D,LDR_LLL1_16,7574,767
+B3,Texture2D,LDR_LLL1_24,7576,767
+B3,Texture2D,Medium06,7578,262655
+B3,Texture2D,Medium04,7580,262655
+B3,Texture2D,LDR_LLL1_12,7582,767
+B3,Texture2D,LDR_LLL1_7,7584,767
+B3,Texture2D,LDR_LLL1_27,7586,767
+B3,Texture2D,LDR_LLL1_20,7588,767
+B3,Texture2D,LDR_LLL1_26,7590,767
+B3,Texture2D,AreaTex,7592,358911
+B3,Texture2D,LDR_LLL1_18,7594,767
+B3,Texture2D,LDR_LLL1_19,7596,767
+B3,Texture2D,LDR_LLL1_1,7598,767
+B3,Texture2D,LDR_LLL1_13,7600,767
+B3,Texture2D,LDR_LLL1_21,7602,767
+B3,Texture2D,Thin02,7604,262655
+B3,Texture2D,LDR_LLL1_0,7606,4607
+B3,Texture2D,LDR_LLL1_5,7608,767
+B3,Texture2D,LDR_LLL1_8,7610,767
+B3,Texture2D,Medium02,7612,262655
+B3,Texture2D,LDR_LLL1_22,7614,767
+B3,Texture2D,BayerMatrix,7616,527
+B3,Texture2D,LDR_LLL1_29,7618,767
+B3,Texture2D,LDR_LLL1_11,7620,767
+B3,Texture2D,Large01,7622,262655
+B3,Texture2D,LDR_LLL1_28,7624,767
+B3,Texture2D,FantasyRivals_Texture_01_A,7836,2796722
+B3,Texture2D,PolygonScifi_01_A,7838,2796722
+B3,Texture2D,FantasyRivals_Texture_01_A,11370,2796784
+B3,Texture2D,Font Texture,11376,66016
+B3,Texture2D,PolygonScifi_01_A,11380,2796784
+B3,Material,Microsoft YaHei UI,-128,912
+B3,Material,Microsoft YaHei UI,-122,912
+B3,Material,Hidden/BlitCopy,-112,2152
+B3,Material,Default UI Material,-110,2376
+B3,Material,SplashScreen-Foreground,-84,2592
+B3,Material,SplashScreen-Background,-82,2096
+B3,Material,Sprites/Mask,-68,2512
+B3,Material,,-60,1832
+B3,Material,Sprites-Default,98,2928
+B3,Material,Font Material,130,2256
+B3,Material,Default-Skybox,7632,2496
+B3,Material,M_BladeTrail,7778,1832
+B3,Material,M_Player,7780,8896
+B3,Material,M_Rival,7782,4928
+B3,Material,amber,7784,8992
+B3,Material,beam,7786,3696
+B3,Material,carbon,7788,8992
+B3,Material,coal,7790,3696
+B3,Material,cool,7792,8992
+B3,Material,deck,7794,8992
+B3,Material,edge,7796,8992
+B3,Material,ember,7798,8992
+B3,Material,fire,7800,3696
+B3,Material,glow,7802,3696
+B3,Material,honey,7804,8992
+B3,Material,ink,7806,3696
+B3,Material,inlay,7808,8992
+B3,Material,iron,7810,8992
+B3,Material,laser,7812,3696
+B3,Material,lip,7814,8992
+B3,Material,orange,7816,8992
+B3,Material,rail,7818,8992
+B3,Material,rust,7820,8992
+B3,Material,seam,7822,8992
+B3,Material,shadow,7824,8992
+B3,Material,sheet,7826,8992
+B3,Material,teal,7828,8992
+B3,Material,void,7830,8992
+B3,Material,white,7832,8992
+B3,Material,worn,7834,8992
+B3,Material,M_Rival,11038,4928
+B3,Material,Font Material,11372,2256
+B3,Material,M_SniperAim,11860,3696
+B3,Material,M_SniperDissolve,12130,4928
+B3,Material,Default-Material,12176,6288
+B3,Material,M_SniperProjectile,12254,3696
+B3,Material,M_BladeTrail,12636,1832
+B3,Mesh,,-2380,1360
+B3,Mesh,,-2378,1360
+B3,Mesh,Blade Trail (Runtime),-130,1128
+B3,Mesh,Shared UI Mesh,-108,1588
+B3,Mesh,Sphere,142,68040
+B3,Mesh,Crusher,7840,153648
+B3,Mesh,Deck,7842,1015224
+B3,Mesh,FanPod,7844,212304
+B3,Mesh,LandingMark,7846,197472
+B3,Mesh,Manifold,7848,147440
+B3,Mesh,RamCover,7850,85688
+B3,Mesh,Roller,7852,182240
+B3,Mesh,SideGuard,7854,45896
+B3,Mesh,Substructure,7856,1554304
+B3,Mesh,Wayfinding,7858,133880
+B3,Mesh,SM_Wep_BarbarianGiant_01,7860,73638
+B3,Mesh,Character_Muscle_Male_01,7862,1017296
+B3,Mesh,Character_Robot_01,11050,1544348
+B3,Mesh,Character_Alien_Male_01,11414,869304
+B3,Mesh,Character_Rich_Female_01,11424,721460
+B3,Mesh,Character_Cyber_Male_01,11482,981980
+B3,Mesh,Character_Monk_Male_01,11504,664504
+B3,Mesh,Character_Android_Female_01,11528,896216
+B3,Mesh,Character_Augmented_Male_01,11542,1452632
+B3,Mesh,Character_CyborgNinja_01,11560,709128
+B3,Mesh,Character_Hologram_Female_01,11576,714580
+B3,Mesh,Character_CyberPunk_Male_01,11584,1079056
+B3,Mesh,Character_Garbage_Male_01,11588,955456
+B3,Mesh,Character_Medical_Male_01,11592,1080352
+B3,Mesh,Character_Cop_01,11606,805944
+B3,Mesh,Character_Junky_Female_01,11680,1351276
+B3,Mesh,Character_Muscle_Male_01,11704,1017296
+B3,Mesh,Character_Cyber_Female_01,11724,1050028
+B3,Mesh,Character_Alien_Male_02,11728,1030960
+B3,Mesh,Character_Junky_Male_01,11750,1138416
+B3,Mesh,Character_Hacker_Female_01,11754,1014012
+B3,Mesh,Character_Rich_Male_01,11760,746692
+B3,Mesh,SM_Wep_Sniper_Plasma_02,12022,93630
+B3,Mesh,SM_Wep_Sniper_Plasma_Trigger_01,12030,7336
+B3,Mesh,SM_Wep_BigOrk_01,12546,88644
+B3,Mesh,Character_MechanicalGolem_01,12574,1885060
+B3,AudioClip,FeelBarbariansAttack4,7910,78319
+B3,AudioClip,FeelBarbariansAttack1,7912,81992
+B3,AudioClip,FootstepGravel1,7914,76011
+B3,AudioClip,CombatPunch1,7916,26116
+B3,AudioClip,FeelStrikeBgMusic,7918,24963844
+B3,AudioClip,FeelBarbarianHit,7920,54480
+B3,AudioClip,FeelBarbariansAttack3,7922,76896
+B3,AudioClip,FeelBarbariansAttack2,7924,118008
+B3,AudioClip,FeelDuckWoosh,7926,48432
+B3,AudioClip,FootstepGravel3,7928,33876
+B3,AudioClip,FootstepGravel2,7930,37642
+B3,AudioClip,CombatPunch2,7932,35822
+B3,AudioClip,FeelBarbariansAttack5,7934,37056
+B3,AudioClip,FootstepGravel3,11032,36080
+B3,AudioClip,ImpactMetal1,11040,218572
+B3,AudioClip,FootstepGravel2,11042,37638
+B3,AudioClip,BulletMetal1,11048,55690
+B3,AudioClip,FootstepGravel1,11052,44064
+B3,AudioClip,FeelBarbariansAttack4,11282,48164
+B3,AudioClip,ScifiGunshot1,11922,38480
+B3,AudioClip,CombatPunch2,11960,35818
+B3,AudioClip,FeelBarbariansAttack3,12294,79100
+B3,AudioClip,FeelBarbariansAttack1,12338,81988
+B3,AudioClip,FeelBarbariansAttack2,12400,118004
+B3,AudioClip,FeelBarbarianHit,12492,54476
+B3,Shader,Sprites/Default,38,42252
+B3,Shader,UI/Default,40,46054
+B3,Shader,Hidden/BlitCopy,48,25757
+B3,Shader,Hidden/Internal-GUITexture,64,43838
+B3,Shader,Sprites/Mask,80,39851
+B3,Shader,Hidden/InternalErrorShader,108,101436
+B3,Shader,Hidden/Internal-Loading,114,35258
+B3,Shader,GUI/Text Shader,132,37178
+B3,Shader,Skybox/Procedural,286,52662
+B3,Shader,Hidden/Universal Render Pipeline/ObjectMotionVectors,288,26755
+B3,Shader,Hidden/Universal Render Pipeline/LutBuilderLdr,290,34333
+B3,Shader,Hidden/Core/FallbackError,292,25637
+B3,Shader,Hidden/Universal Render Pipeline/CameraMotionBlur,294,70090
+B3,Shader,Hidden/Universal Render Pipeline/Blit,296,26734
+B3,Shader,Universal Render Pipeline/Unlit,298,77544
+B3,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass,300,99286
+B3,Shader,Hidden/Universal Render Pipeline/TemporalAA,302,225985
+B3,Shader,Hidden/Universal Render Pipeline/Scaling Setup,304,33533
+B3,Shader,Universal Render Pipeline/Lit,306,276565
+B3,Shader,Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling,308,34769
+B3,Shader,Hidden/Universal Render Pipeline/StencilDeferred,310,15880
+B3,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/Vertexlit,312,135995
+B3,Shader,Hidden/Universal Render Pipeline/GaussianDepthOfField,314,111784
+B3,Shader,Hidden/Universal Render Pipeline/Debug/DebugReplacement,316,26387
+B3,Shader,Hidden/Universal/BlitHDROverlay,318,6203
+B3,Shader,Hidden/Universal Render Pipeline/LutBuilderHdr,320,62408
+B3,Shader,Hidden/Universal Render Pipeline/Sampling,322,25242
+B3,Shader,Hidden/Universal Render Pipeline/LensFlareDataDriven,324,258290
+B3,Shader,Hidden/Universal/CoreBlit,326,610485
+B3,Shader,Hidden/Universal Render Pipeline/FallbackError,328,25700
+B3,Shader,Hidden/Universal/CoreBlitColorAndDepth,330,50698
+B3,Shader,Hidden/Universal Render Pipeline/CameraMotionVectors,332,25243
+B3,Shader,RobotArena/BladeTrail,334,25161
+B3,Shader,Hidden/Universal Render Pipeline/UberPost,336,6375289
+B3,Shader,Hidden/Universal Render Pipeline/Bloom,338,125746
+B3,Shader,Hidden/Universal Render Pipeline/BokehDepthOfField,340,198456
+B3,Shader,Hidden/Universal Render Pipeline/FinalPost,342,426727
+B3,Shader,Hidden/Universal Render Pipeline/CopyDepth,344,53961
+B3,Shader,Hidden/Universal Render Pipeline/SubpixelMorphologicalAntialiasing,346,110726
+B3,Shader,Hidden/Universal Render Pipeline/Stop NaN,348,24749
+B3,Shader,Hidden/Universal/HDRDebugView,350,57516
+B3,Shader,Hidden/Universal Render Pipeline/MaterialError,352,24190
+B3,Shader,Hidden/TerrainEngine/Details/UniversalPipeline/WavingDoublePass,354,116922
+B3,Shader,Hidden/Shader Graph/FallbackError,356,24583
+B3,Shader,Hidden/Universal Render Pipeline/PaniniProjection,358,29979
+B3,Shader,Hidden/Universal Render Pipeline/FallbackLoading,360,24310
+B3,Shader,Shader Graphs/SG_RobotDissolve,7864,189075
+B3,Shader,Shader Graphs/SG_RobotDissolve,11382,188983
+B3,Shader,Hidden/Shader Graph/FallbackError,11384,24569
+B3,Shader,Hidden/Core/FallbackError,11444,24885
+B3,Shader,Hidden/Universal Render Pipeline/FallbackError,11652,24900
+B3,Shader,Universal Render Pipeline/Unlit,12012,77544
+B3,Shader,Standard,12266,535892
+B3,Shader,Legacy Shaders/VertexLit,12268,91653
+B3,Shader,RobotArena/BladeTrail,12604,25161
+B3,Font,Microsoft YaHei UI,-124,10724
+B3,Font,Microsoft YaHei UI,-118,992
+B3,Font,LegacyRuntime,134,2460
+B3,Font,Lato-Black,11374,685299

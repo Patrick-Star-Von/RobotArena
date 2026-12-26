@@ -1,0 +1,12 @@
+Assets/Feel/MMTools/Core/MMAudio/MMSoundManager/Settings/MMSoundManagerAudioMixer.mixer
+Assets/Feel/MMTools/Demos/MMTween/Fonts/Lato/TTF/Lato-Black.ttf
+Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel1.wav
+Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel2.wav
+Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel3.wav
+Assets/Feel/NiceVibrations/HapticSamples/Impacts/BulletMetal1.wav
+Assets/Feel/NiceVibrations/HapticSamples/Impacts/ImpactMetal1.wav
+Assets/Material/M_Rival.mat
+Assets/PolygonFantasyRivals/Textures/FantasyRivals_Texture_01_A.png
+Assets/PolygonSciFiCity/Models/Characters.fbx
+Assets/Prefabs/DamageNumber.prefab
+Assets/Shaders/SG_RobotDissolve.shadergraph

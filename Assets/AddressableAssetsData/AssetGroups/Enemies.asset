@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Enemies
+  m_EditorClassIdentifier: 
+  m_GroupName: Enemies
+  m_Data:
+    m_SerializedData: []
+  m_GUID: e7eba4de30330d44f8948bd6fb97373e
+  m_SerializeEntries:
+  - m_GUID: 0292ed676060beb4da22ac379fdbd1d6
+    m_Address: Assets/Prefabs/Enemy_robot.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0331639d321122c41aba867fbaccba67
+    m_Address: Assets/Prefabs/Enemy_sniper.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20086dbcd79c86f438f5b728bfab96f5
+    m_Address: Assets/Prefabs/Enemy_MechanicalGolem_01.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: e176e403921b7834c8e6eda5e868e909, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 314151df372d9d644bbbbbe1d9112b37, type: 2}
+    - {fileID: 11400000, guid: 8d61fae91dfaa074a898e4d043cfd426, type: 2}

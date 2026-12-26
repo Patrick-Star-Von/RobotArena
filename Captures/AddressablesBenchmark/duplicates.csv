@@ -1,0 +1,14 @@
+﻿variant,guid,path,distinctDuplicateObjects,extraCopies
+A,0e78e1fac87e916469a941a82bb69bd5,Assets/Prefabs/DamageNumber.prefab,15,30
+A,462a5605cd4f4de48821603c760ce4a6,Assets/Feel/MMTools/Demos/MMTween/Fonts/Lato/TTF/Lato-Black.ttf,3,6
+A,7e984f512e89b60468e829489e8883e3,Assets/Feel/MMTools/Core/MMAudio/MMSoundManager/Settings/MMSoundManagerAudioMixer.mixer,6,12
+A,91b31a71beb3b254e80a8103d62fcf52,Assets/PolygonFantasyRivals/Textures/FantasyRivals_Texture_01_A.png,1,1
+A,c8ad05c7ac4804d67a9aba9617b6abcc,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel3.wav,1,2
+A,da2108399e6e196469333da719c2704e,Assets/Material/M_Rival.mat,1,1
+A,4267b36b1ce8c4beebe7ef729212f7a8,Assets/Feel/NiceVibrations/HapticSamples/Impacts/ImpactMetal1.wav,1,1
+A,07136ac501e3476408814167cc3547c1,Assets/Shaders/SG_RobotDissolve.shadergraph,1,2
+A,d1d3cb96244b84eb8bb9acd2272505ce,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel2.wav,1,2
+A,da07703fcc09f8d4799221050659bd55,Packages/com.unity.shadergraph/Editor/Resources/Shaders/FallbackError.shader,1,2
+A,f13349cc09b03d447a26b54d406aaa8e,Assets/PolygonSciFiCity/Models/Characters.fbx,2,2
+A,08b15283493d14e6ebacebed36250d4e,Assets/Feel/NiceVibrations/HapticSamples/Impacts/BulletMetal1.wav,1,1
+A,3376c0b6a8c5f4b539dbbf44b0698d59,Assets/Feel/NiceVibrations/HapticSamples/Footsteps/FootstepGravel1.wav,1,2
