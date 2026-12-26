@@ -1,6 +1,10 @@
 # RobotArena
 
-**[下载 Windows x64 试玩版（v1.1.0）](https://github.com/Patrick-Star-Von/RobotArena/releases/download/v1.1.0/RobotArena-Windows-x64.zip)**
+**[实机录像 · 1 分 05 秒](https://raw.githubusercontent.com/Patrick-Star-Von/RobotArena/main/Captures/RobotArena-Gameplay.mp4)**　·　[下载 1080p 原片](https://github.com/Patrick-Star-Von/RobotArena/releases/download/v1.1.0/RobotArena-Gameplay-1080p.mp4)　·　[Windows x64 试玩版 v1.1.0](https://github.com/Patrick-Star-Von/RobotArena/releases/download/v1.1.0/RobotArena-Windows-x64.zip)
+
+[![第三波实战片段 · 斧击、狙击预警与机械傀儡](Captures/RobotArena-Combat.webp)](https://raw.githubusercontent.com/Patrick-Star-Von/RobotArena/main/Captures/RobotArena-Gameplay.mp4)
+
+<sub>点击动图打开完整录像。00:07 第一波近战　·　00:26 利用掩体周旋　·　00:41 选择强化　·　00:47 机械傀儡与狙击兵夹击</sub>
 
 下载 ZIP 后完整解压，双击 `RobotArena.exe` 即可开始游戏，无需安装 Unity。
 
